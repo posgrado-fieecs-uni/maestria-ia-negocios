@@ -8,14 +8,15 @@
 <link rel="icon" href="img/logo.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#fff;color:#15211C;font-family:'Archivo',system-ui,sans-serif}
+body{margin:0;background:#fff;color:#15211C;font-family:'DM Sans',system-ui,sans-serif}
+h1,h2,h3,h4{font-family:'Archivo',system-ui,sans-serif}
 a{color:#00533E}a:hover{color:#003A2B}
 h1,h2,h3,p{margin:0}
 button{font-family:inherit;cursor:pointer}
 :focus-visible{outline:3px solid #7A5C14;outline-offset:3px}
-.serif{font-family:'Source Serif 4',Georgia,serif}
+.serif{font-family:'DM Sans',system-ui,sans-serif}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -121,7 +122,7 @@ button{font-family:inherit;cursor:pointer}
 <p class="serif" style="font-size:19px;line-height:1.65;color:#2C3A34;margin-top:22px">Ingenieros, estadísticos, economistas, gestores públicos y profesionales de sistemas, operaciones, riesgos o auditoría que conducen proyectos tecnológicos en el Estado, la banca, la industria, la minería, la logística, la salud o la educación.</p>
 <p class="serif" style="font-size:17px;line-height:1.65;color:#55645D;margin-top:18px">No es un curso de herramientas de productividad. Exige disposición para el trabajo cuantitativo y computacional; si te falta base, la nivelación te prepara antes del primer ciclo.</p>
 </div>
-<div style="flex:1.3 1 460px;min-width:0;background:#F4F7F5;border-radius:16px;padding:36px">
+<div style="flex:1.3 1 460px;min-width:0;border-left:3px solid #00533E;padding:6px 0 6px 32px">
 <p style="font-size:17px;font-weight:600;color:#003A2B">¿Desde dónde llegas?</p>
 <div role="group" aria-label="Elige tu perfil" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
 <sc-for list="{{perfiles}}" as="p" hint-placeholder-count="4">
@@ -137,45 +138,43 @@ button{font-family:inherit;cursor:pointer}
 </section>
 
 <!-- PLAN DE ESTUDIOS -->
-<section id="plan" aria-labelledby="plan-t" style="background:#F4F7F5">
+<section id="plan" aria-labelledby="plan-t" style="background:#fff">
 <div style="max-width:1200px;margin:0 auto;padding:112px 32px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
 <div style="max-width:640px">
 <h2 id="plan-t" style="font-size:clamp(32px,3.6vw,46px);line-height:1.1;font-weight:800;font-stretch:112%;letter-spacing:-0.02em;color:#003A2B">Malla curricular: cuatro ciclos, un solo hilo.</h2>
 <p class="serif" style="font-size:18px;line-height:1.6;color:#2C3A34;margin-top:16px">Cada curso aporta una pieza a tu proyecto integrador. Aquí tienes qué verás y qué entregarás en cada uno.</p>
 </div>
-<dl style="margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,auto));gap:14px">
-<div style="background:#fff;border-radius:12px;padding:14px 18px;border:1px solid #CFDDD5"><dt style="font-size:13px;color:#55645D">Ciclos</dt><dd style="margin:2px 0 0;font-size:28px;font-weight:800;color:#00533E">4</dd></div>
-<div style="background:#fff;border-radius:12px;padding:14px 18px;border:1px solid #CFDDD5"><dt style="font-size:13px;color:#55645D">Cursos</dt><dd style="margin:2px 0 0;font-size:28px;font-weight:800;color:#00533E">12</dd></div>
-<div style="background:#fff;border-radius:12px;padding:14px 18px;border:1px solid #CFDDD5"><dt style="font-size:13px;color:#55645D">Créditos</dt><dd style="margin:2px 0 0;font-size:28px;font-weight:800;color:#00533E">48</dd></div>
-<div style="background:#fff;border-radius:12px;padding:14px 18px;border:1px solid #CFDDD5"><dt style="font-size:13px;color:#55645D">Modalidad</dt><dd style="margin:2px 0 0;font-size:28px;font-weight:800;color:#00533E">Virtual</dd></div>
+<dl style="margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,auto));gap:28px">
+<div style="padding:2px 0 2px 14px;border-left:2px solid #C29940"><dt style="font-size:13px;color:#55645D">Ciclos</dt><dd style="margin:2px 0 0;font-size:28px;font-weight:800;color:#00533E">4</dd></div>
+<div style="padding:2px 0 2px 14px;border-left:2px solid #C29940"><dt style="font-size:13px;color:#55645D">Cursos</dt><dd style="margin:2px 0 0;font-size:28px;font-weight:800;color:#00533E">12</dd></div>
+<div style="padding:2px 0 2px 14px;border-left:2px solid #C29940"><dt style="font-size:13px;color:#55645D">Créditos</dt><dd style="margin:2px 0 0;font-size:28px;font-weight:800;color:#00533E">48</dd></div>
+<div style="padding:2px 0 2px 14px;border-left:2px solid #C29940"><dt style="font-size:13px;color:#55645D">Modalidad</dt><dd style="margin:2px 0 0;font-size:28px;font-weight:800;color:#00533E">Virtual</dd></div>
 </dl>
 </div>
-<div style="display:flex;flex-direction:column;gap:28px;margin-top:52px">
+<div style="margin-top:48px">
 <sc-for list="{{malla}}" as="c" hint-placeholder-count="4">
-<div style="display:flex;flex-wrap:wrap;gap:16px;align-items:stretch">
-<div style="{{c.panel}}">
-<span style="display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.14);border:2px solid #D9B65C;font-size:20px;font-weight:800;color:#fff">{{c.num}}</span>
-<p style="font-size:15px;font-weight:600;color:#D9B65C;margin-top:18px">{{c.n}}</p>
-<h3 style="font-size:22px;line-height:1.2;font-weight:800;font-stretch:108%;color:#fff;margin-top:4px">{{c.tema}}</h3>
-<p class="serif" style="font-size:15px;line-height:1.5;color:#CFE3D8;margin-top:10px">{{c.lema}}</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px 56px;padding:44px 0 20px;border-top:1px solid #CFDDD5">
+<div style="flex:1 1 230px;min-width:0">
+<p style="font-family:'Archivo',sans-serif;font-size:72px;line-height:.9;font-weight:800;font-stretch:115%;color:{{c.numColor}}">{{c.num}}</p>
+<p style="font-size:15px;font-weight:700;color:{{c.numColor}};margin-top:14px">{{c.n}}</p>
+<h3 style="font-size:24px;line-height:1.2;font-weight:800;font-stretch:108%;color:#003A2B;margin-top:4px">{{c.tema}}</h3>
+<p class="serif" style="font-size:16px;line-height:1.55;color:#55645D;margin-top:10px">{{c.lema}}</p>
 </div>
-<div style="flex:999 1 600px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px">
+<div style="flex:999 1 620px;min-width:0">
 <sc-for list="{{c.cursos}}" as="k" hint-placeholder-count="3">
-<article style="{{k.card}}">
-<div style="display:flex;align-items:center;gap:12px">
-<span style="flex:none;width:44px;height:44px;border-radius:12px;background:{{k.iconBg}};display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="{{k.iconColor}}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{k.icon}}"></path></svg></span>
-<p style="font-size:13px;font-weight:600;color:#55645D;line-height:1.35">{{k.cod}}<span style="display:block;color:{{k.tagColor}}">{{k.tipo}}</span></p>
+<div style="{{k.row}}">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="{{k.iconColor}}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;margin-top:4px"><path d="{{k.icon}}"></path></svg>
+<div style="flex:1;min-width:0">
+<p style="font-size:13px;font-weight:600;color:{{k.tagColor}}">{{k.cod}} · {{k.tipo}}</p>
+<h4 style="font-size:19px;line-height:1.3;font-weight:700;color:#003A2B;margin:4px 0 0">{{k.t}}</h4>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:10px 36px;margin-top:12px">
+<p style="font-size:15px;line-height:1.6;color:#2C3A34"><span style="display:block;font-size:13px;font-weight:700;color:#00533E;margin-bottom:2px">Lo que verás</span>{{k.ver}}</p>
+<p style="font-size:15px;line-height:1.6;color:#2C3A34"><span style="display:block;font-size:13px;font-weight:700;color:#7A5C14;margin-bottom:2px">Lo que entregarás</span>{{k.ent}}</p>
 </div>
-<h4 style="font-size:18px;line-height:1.3;font-weight:700;color:#003A2B;margin:14px 0 0">{{k.t}}</h4>
-<p style="font-size:13px;font-weight:700;color:#00533E;margin-top:14px">Lo que verás</p>
-<p class="serif" style="font-size:15px;line-height:1.55;color:#2C3A34;margin-top:4px">{{k.ver}}</p>
-<div style="margin-top:14px;padding:12px 14px;border-radius:10px;background:#FBF6E9;border-left:3px solid #C29940">
-<p style="font-size:13px;font-weight:700;color:#7A5C14">Lo que entregarás</p>
-<p class="serif" style="font-size:15px;line-height:1.5;color:#2C3A34;margin-top:4px">{{k.ent}}</p>
+<p style="font-size:13px;color:#55645D;margin-top:10px">{{k.pre}}</p>
 </div>
-<p style="font-size:13px;color:#55645D;margin-top:12px">{{k.pre}}</p>
-</article>
+</div>
 </sc-for>
 </div>
 </div>
@@ -239,7 +238,7 @@ button{font-family:inherit;cursor:pointer}
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px 36px;margin-top:44px">
 <sc-for list="{{comp}}" as="c" hint-placeholder-count="9">
 <div style="display:flex;gap:16px">
-<span style="flex:none;width:44px;height:44px;border-radius:12px;background:#fff;border:1px solid #CFDDD5;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00533E" stroke-width="1.7" aria-hidden="true"><path d="{{c.icon}}"></path></svg></span>
+<span style="flex:none;width:30px;height:30px;display:flex;align-items:flex-start;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#00533E" stroke-width="1.7" aria-hidden="true"><path d="{{c.icon}}"></path></svg></span>
 <div><h3 style="font-size:18px;font-weight:700;color:#003A2B">{{c.t}}</h3><p class="serif" style="font-size:15.5px;line-height:1.55;color:#2C3A34;margin-top:4px">{{c.d}}</p></div>
 </div>
 </sc-for>
@@ -263,7 +262,7 @@ button{font-family:inherit;cursor:pointer}
 </button>
 </sc-for>
 </div>
-<article aria-live="polite" style="flex:1.25 1 480px;min-width:0;background:#F4F7F5;border-radius:16px;padding:36px">
+<article aria-live="polite" style="flex:1.25 1 480px;min-width:0;border-top:3px solid #00533E;padding:28px 0 0">
 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:22px">
 <img src="{{doc.img}}" alt="{{doc.n}}" style="width:112px;height:112px;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #C29940">
 <div style="flex:1 1 240px;min-width:0">
@@ -302,27 +301,27 @@ button{font-family:inherit;cursor:pointer}
 <p class="serif" style="font-size:18px;line-height:1.6;color:#CFE3D8;max-width:32em">Admisión 2027-I. La enseñanza se paga en mensualidades o con descuento por pago adelantado.</p>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin-top:44px">
-<div style="background:#fff;color:#15211C;border-radius:16px;padding:32px">
-<p style="font-size:15px;font-weight:700;color:#00533E">Para postular</p>
+<div style="color:#fff;border-top:2px solid #D9B65C;padding:22px 0 0">
+<p style="font-size:15px;font-weight:700;color:#D9B65C">Para postular</p>
 <dl style="margin:18px 0 0;display:grid;gap:16px">
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #E3EDE8;padding-bottom:14px"><dt style="font-size:16px;color:#2C3A34">Prospecto<span style="display:block;font-size:13px;color:#55645D">Postulantes externos</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#003A2B">S/ 250.00</dd></div>
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #E3EDE8;padding-bottom:14px"><dt style="font-size:16px;color:#2C3A34">Prospecto<span style="display:block;font-size:13px;color:#55645D">Egresados de la UNI</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#003A2B">S/ 212.50</dd></div>
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><dt style="font-size:16px;color:#2C3A34">Derecho de admisión</dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#003A2B">S/ 550.00</dd></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:14px"><dt style="font-size:16px;color:#E6F0EA">Prospecto<span style="display:block;font-size:13px;color:#A9C7B8">Postulantes externos</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#fff">S/ 250.00</dd></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:14px"><dt style="font-size:16px;color:#E6F0EA">Prospecto<span style="display:block;font-size:13px;color:#A9C7B8">Egresados de la UNI</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#fff">S/ 212.50</dd></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><dt style="font-size:16px;color:#E6F0EA">Derecho de admisión</dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#fff">S/ 550.00</dd></div>
 </dl>
 </div>
-<div style="background:#fff;color:#15211C;border-radius:16px;padding:32px">
-<p style="font-size:15px;font-weight:700;color:#00533E">Durante la maestría</p>
+<div style="color:#fff;border-top:2px solid #D9B65C;padding:22px 0 0">
+<p style="font-size:15px;font-weight:700;color:#D9B65C">Durante la maestría</p>
 <dl style="margin:18px 0 0;display:grid;gap:16px">
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #E3EDE8;padding-bottom:14px"><dt style="font-size:16px;color:#2C3A34">Matrícula por ciclo<span style="display:block;font-size:13px;color:#55645D">4 matrículas, al inicio de cada ciclo</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#003A2B">S/ 656.00</dd></div>
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #E3EDE8;padding-bottom:14px"><dt style="font-size:16px;color:#2C3A34">Enseñanza total<span style="display:block;font-size:13px;color:#55645D">48 créditos a S/ 500 por crédito</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#003A2B">S/ 24,000.00</dd></div>
-<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><dt style="font-size:16px;color:#2C3A34">Mensualidad<span style="display:block;font-size:13px;color:#55645D">16 mensualidades, 4 por ciclo</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#003A2B">S/ 1,500.00</dd></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:14px"><dt style="font-size:16px;color:#E6F0EA">Matrícula por ciclo<span style="display:block;font-size:13px;color:#A9C7B8">4 matrículas, al inicio de cada ciclo</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#fff">S/ 656.00</dd></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid rgba(255,255,255,.16);padding-bottom:14px"><dt style="font-size:16px;color:#E6F0EA">Enseñanza total<span style="display:block;font-size:13px;color:#A9C7B8">48 créditos a S/ 500 por crédito</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#fff">S/ 24,000.00</dd></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px"><dt style="font-size:16px;color:#E6F0EA">Mensualidad<span style="display:block;font-size:13px;color:#A9C7B8">16 mensualidades, 4 por ciclo</span></dt><dd style="margin:0;font-size:26px;font-weight:800;font-stretch:108%;color:#fff">S/ 1,500.00</dd></div>
 </dl>
 </div>
 </div>
 <p style="font-size:16px;font-weight:600;color:#fff;margin-top:36px">Descuentos sobre los créditos de enseñanza</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:14px">
-<div style="display:flex;align-items:center;gap:18px;border:1.5px solid #D9B65C;border-radius:14px;padding:18px 22px"><span style="font-size:40px;font-weight:800;font-stretch:112%;color:#D9B65C">8 %</span><span style="font-size:16px;line-height:1.4;color:#E6F0EA">Pagando el ciclo por adelantado</span></div>
-<div style="display:flex;align-items:center;gap:18px;border:1.5px solid #D9B65C;border-radius:14px;padding:18px 22px"><span style="font-size:40px;font-weight:800;font-stretch:112%;color:#D9B65C">16 %</span><span style="font-size:16px;line-height:1.4;color:#E6F0EA">Pagando la maestría completa por adelantado</span></div>
+<div style="display:flex;align-items:center;gap:18px;padding:4px 0"><span style="font-size:40px;font-weight:800;font-stretch:112%;color:#D9B65C">8 %</span><span style="font-size:16px;line-height:1.4;color:#E6F0EA">Pagando el ciclo por adelantado</span></div>
+<div style="display:flex;align-items:center;gap:18px;padding:4px 0"><span style="font-size:40px;font-weight:800;font-stretch:112%;color:#D9B65C">16 %</span><span style="font-size:16px;line-height:1.4;color:#E6F0EA">Pagando la maestría completa por adelantado</span></div>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:36px">
 <a href="{{waInv}}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:8px;background:#fff;color:#003A2B;text-decoration:none;font-weight:700;font-size:17px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"></path></svg>Solicitar orden de pago por WhatsApp</a>
@@ -351,7 +350,7 @@ button{font-family:inherit;cursor:pointer}
 <li style="padding:24px 0;border-top:3px solid #C29940"><span style="font-size:15px;font-weight:600;color:#7A5C14">Paso 4</span><h3 style="font-size:21px;font-weight:700;color:#003A2B;margin-top:8px">Resultados y matrícula</h3><p class="serif" style="font-size:16px;line-height:1.55;color:#55645D;margin-top:8px">Publicación de resultados, formalización e inicio de clases.</p></li>
 </ol>
 <div style="display:flex;flex-wrap:wrap;gap:24px;margin-top:40px">
-<div style="flex:1 1 340px;min-width:0;background:#F4F7F5;border-radius:16px;padding:28px">
+<div style="flex:1 1 340px;min-width:0;border-top:2px solid #00533E;padding:22px 0 0">
 <p style="font-size:17px;font-weight:700;color:#003A2B">Evaluación de admisión, sobre 20 puntos</p>
 <dl style="margin:18px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
 <div><dt style="font-size:14px;color:#55645D">Ensayo</dt><dd style="margin:4px 0 0;font-size:28px;font-weight:800;color:#00533E">10 pts</dd></div>
@@ -360,7 +359,7 @@ button{font-family:inherit;cursor:pointer}
 </dl>
 <p style="font-size:14px;line-height:1.5;color:#55645D;margin-top:18px">El ensayo se entrega hasta las 11:59 p. m. de la fecha límite. Consulta la guía de elaboración con la coordinación.</p>
 </div>
-<div style="flex:1.2 1 400px;min-width:0;border:1px solid #CFDDD5;border-radius:16px;padding:28px">
+<div style="flex:1.2 1 400px;min-width:0;border-top:2px solid #00533E;padding:22px 0 0">
 <p style="font-size:17px;font-weight:700;color:#003A2B">Cronograma 2027-I</p>
 <table style="width:100%;border-collapse:collapse;margin-top:12px;font-size:16px">
 <tbody>
@@ -377,7 +376,7 @@ button{font-family:inherit;cursor:pointer}
 </div>
 </sc-if>
 <sc-if value="{{pre}}" hint-placeholder-val="{{false}}">
-<div style="margin-top:36px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;background:#F4F7F5;border-radius:16px;padding:36px">
+<div style="margin-top:36px;display:flex;flex-wrap:wrap;gap:28px;align-items:center;border-left:3px solid #C29940;padding:6px 0 6px 32px">
 <div style="flex:1 1 420px;min-width:0">
 <p class="serif" style="font-size:20px;line-height:1.6;color:#2C3A34">Ingreso a través de la premaestría, como ruta de nivelación hacia la maestría.</p>
 <p style="font-size:17px;line-height:1.6;color:#003A2B;font-weight:600;margin-top:16px">Próximamente tendremos más información sobre esta modalidad de ingreso: cursos, condiciones, vacantes y fechas.</p>
@@ -521,13 +520,11 @@ class Component extends DCLogic {
         { cod:'MIATD402', pi:true, i:IC.pi2, t:'Proyecto Integrador II: Implementación y Evaluación', ver:'Integración final; piloto o prueba controlada; validación de seguridad y riesgos; medición contra la línea base; impacto operativo; sostenibilidad; informe académico y defensa.', ent:'Solución o piloto verificable, informe de resultados, repositorio y defensa sustentada en evidencia.', pre:'Prerrequisito: MIATD302; correquisito: MIATD401' },
         { cod:'MIATD403', el:true, i:IC.ele, t:'Electivo II', ver:'Un segundo curso de especialización. Al menos uno de tus dos electivos es propio del programa.', ent:'Según el electivo elegido.', pre:'Prerrequisitos según el electivo' } ] }
     ];
-    const malla = M.map((c,i) => ({ ...c, num: String(i+1),
-      panel: 'flex:1 1 230px;min-width:0;max-width:100%;box-sizing:border-box;border-radius:16px;padding:26px 24px;background:' + (i===3 ? '#7A5C14' : '#003A2B'),
-      cursos: c.cursos.map((k) => ({ ...k, icon:k.i,
+    const malla = M.map((c,i) => ({ ...c, num: String(i+1), numColor: i===3 ? '#8C6B1F' : '#00533E',
+      cursos: c.cursos.map((k,j) => ({ ...k, icon:k.i,
         tipo: k.pi ? 'Proyecto integrador · 4 créditos' : (k.el ? 'Electivo · 4 créditos' : 'Obligatorio · 4 créditos'),
-        tagColor: k.pi ? '#7A5C14' : '#00533E',
-        iconBg: k.pi ? '#FBF6E9' : '#E3EDE8', iconColor: k.pi ? '#8C6B1F' : '#00533E',
-        card: 'background:#fff;border-radius:16px;padding:22px;' + (k.pi ? 'border:1.5px solid #C29940' : (k.el ? 'border:1.5px dashed #00533E' : 'border:1px solid #CFDDD5')) })) }));
+        tagColor: k.pi ? '#7A5C14' : '#55645D', iconColor: k.pi ? '#8C6B1F' : '#00533E',
+        row: 'display:flex;gap:18px;padding:22px 0;' + (j ? 'border-top:1px solid #E3EDE8' : '') })) }));
     const tab = (on) => on ? 'text-align:left;padding:16px 20px;border-radius:12px;border:0;background:#003A2B;color:#fff' : 'text-align:left;padding:16px 20px;border-radius:12px;border:0;background:transparent;color:#003A2B';
     const ciclos = C.map((c,i) => ({ n:c.n, tema:c.tema, on: s.ciclo===i, st: tab(s.ciclo===i), pick: set({ciclo:i, curso:0}) }));
     const cursos = C[s.ciclo].cursos.map((k,i) => ({ ...k, open: s.curso===i, sign: s.curso===i ? '−' : '+', toggle: set({curso: s.curso===i ? -1 : i}) }));
@@ -550,7 +547,7 @@ class Component extends DCLogic {
     ].map((e) => { const D=e.l==='D'; return { ...e, icon:e.i,
       linea: {A:'Línea A · Transformación institucional',B:'Línea B · Gobernanza y riesgos',C:'Línea C · Decisiones y operaciones',D:'Línea D · Compartido con la MDS, sujeto a habilitación'}[e.l],
       tagc: D ? '#7A5C14' : '#00533E', ic: D ? '#8C6B1F' : '#00533E',
-      tile: 'flex:none;width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;box-sizing:border-box;' + (D ? 'background:#FBF6E9;border:1.5px dashed #C29940' : 'background:#E3EDE8') }; });
+      tile: 'flex:none;width:34px;height:40px;display:flex;align-items:flex-start;justify-content:center;padding-top:2px' }; });
     const L = [['T','Todas las líneas'],['A','A. Transformación institucional'],['B','B. Gobernanza y riesgos'],['C','C. Decisiones y operaciones'],['D','D. Tecnologías avanzadas']];
     const lst = (on) => on ? 'text-align:left;min-height:44px;padding:0 16px;border-radius:8px;border:0;background:#E3EDE8;color:#003A2B;font-size:16px;font-weight:700' : 'text-align:left;min-height:44px;padding:0 16px;border-radius:8px;border:0;background:transparent;color:#2C3A34;font-size:16px';
     const lineas = L.map(([k,label]) => ({ label, on: s.linea===k, st: lst(s.linea===k), pick: set({linea:k}) }));
