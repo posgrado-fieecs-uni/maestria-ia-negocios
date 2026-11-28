@@ -1,4 +1,4 @@
-# Maestría en Inteligencia Artificial para los Negocios · Posgrado FIEECS–UNI
+# Maestría en Inteligencia Artificial Aplicado a los Negocios · Posgrado FIEECS–UNI
 
 Sitio web informativo de la maestría (Unidad de Posgrado, Facultad de Ingeniería Económica, Estadística y Ciencias Sociales, Universidad Nacional de Ingeniería).
 
