@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta name="robots" content="noindex,nofollow">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pre-Maestría en Data Science e Inteligencia Artificial 2027-I | FIEECS-UNI</title>
@@ -179,6 +178,20 @@ details .in{padding:0 0 22px;font-size:15.5px;color:#3a4a60}
 .who .rl{opacity:.8;font-size:14.5px;display:block;margin-bottom:16px}
 .who .bt{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
 .who .ln{font-size:15px;line-height:1.9}
+.iband{background:var(--gold);color:#1d2b3f}
+.iband .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px 28px;flex-wrap:wrap;padding-top:18px;padding-bottom:18px}
+.iband b{font:800 20px Archivo,'DM Sans',sans-serif;display:block}.iband span{font-size:15px}
+.iband .ib{display:flex;gap:10px;flex-wrap:wrap}
+.iband .btn{background:var(--navy);color:#fff;padding:13px 22px}.iband .btn:hover{background:var(--deep)}
+.ins2{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+.ins2>div{background:#fff;color:var(--ink);border-radius:16px;padding:30px}
+.ins2 small{font:600 13px 'DM Sans';color:var(--violet);display:block;margin-bottom:4px}
+.ins2 h3{font-size:24px;color:var(--deep);margin-bottom:18px}
+.ins2 .btn.gold{font-size:17px;padding:16px 28px;width:100%;justify-content:center}
+.ins2 .as{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:15.5px;line-height:1.8}
+.ins2 .as a{color:var(--navy);font-weight:600}
+.insm{margin-top:20px;opacity:.9}.insm a{color:#fff}
+@media(max-width:860px){.ins2{grid-template-columns:1fr}.iband .ib,.iband .btn{width:100%;justify-content:center}}
 .bro{display:grid;grid-template-columns:200px 1fr;gap:34px;align-items:center;margin-top:46px;padding-top:42px;border-top:1px solid rgba(255,255,255,.25)}
 .bro img{box-shadow:0 12px 28px rgba(0,0,0,.35);border-radius:3px}
 footer{background:#14304f;color:#cbd6e6;padding:30px 0;font-size:14px}
@@ -318,6 +331,7 @@ html{scroll-padding-top:128px}
  </div>
 </div>
 
+<div class="iband" id="iband"><div class="wrap"><div><b>Inscripciones abiertas</b><span>Inicio de clases: lunes 18 de enero de 2027</span></div><div class="ib" data-ins></div></div></div>
 <section id="presentacion">
  <div class="wrap">
   <div class="pres reveal">
@@ -415,11 +429,6 @@ html{scroll-padding-top:128px}
    <p class="lead narrow">Ejemplos del tipo de problemas que podrás abordar con los contenidos de ambos cursos, según tu sector.</p>
    <div class="sect" id="sect"></div>
    <p style="font-size:14px;color:var(--mute);margin-top:16px">Ejemplos ilustrativos; no son proyectos obligatorios del programa.</p>
-  </div>
-  <div class="reveal" style="margin-top:60px">
-   <h3 class="cmpt" style="margin-top:0">Herramientas con las que trabajarás <span class="badge">Referencial</span></h3>
-   <div class="tools" id="tools"></div>
-   <p style="font-size:15px;color:var(--mute);max-width:720px">Lista derivada del temario, sujeta a validación de los docentes. Los requisitos de equipo y software los confirmará la coordinación antes del inicio.</p>
   </div>
  </div>
 </section>
@@ -528,11 +537,11 @@ html{scroll-padding-top:128px}
   <div class="grid reveal">
    <div>
     <h2>Inscripciones e informes</h2><span class="gold"></span>
-    <p class="lead" style="color:#fff">Elige la maestría que más te interesa y te atenderá su asesora: inscripción, orden de pago y cualquier duda. Es solo tu interés inicial; la elección definitiva la haces al aprobar la pre-maestría.</p>
-    <div class="seg" role="radiogroup" aria-label="Maestría de interés" id="seg"></div>
+    <p class="lead" style="color:#fff">Inscríbete según la maestría que más te interesa; su asesora te acompañará con la inscripción, la orden de pago y cualquier duda. Es solo tu interés inicial: la elección definitiva la haces al aprobar la pre-maestría.</p>
    </div>
-   <div class="who" id="who" aria-live="polite"></div>
   </div>
+  <div class="ins2 reveal" id="ins2"></div>
+  <p class="insm reveal">Correo para ambas: <a data-mail href="#">info.posgrado.fieecs@uni.edu.pe</a></p>
   <div class="bro reveal">
    <img src="img/pre_portada.jpg" alt="Portada del brochure de la Pre-Maestría 2027-I" loading="lazy">
    <div><h3 style="color:#fff;margin-bottom:8px">Brochure de la pre-maestría</h3><p style="margin-bottom:18px">Resumen del programa en 7 páginas, para leer o compartir.</p>
@@ -562,9 +571,9 @@ const DATA = {
      ['Te prepara para',['Diseñar flujos de datos, entrenar modelos y llevarlos a producción.','Liderar proyectos de IA, automatizar procesos y gobernar su uso.']],
      ['Encaja mejor si…',['Disfrutas programar y quieres profundizar en modelos y arquitectura de datos.','Gestionas procesos, equipos o servicios y quieres llevar la IA a tu organización.']],
      ['Áreas de formación',[['Ingeniería de datos','Machine Learning','Deep Learning','IA generativa','Big Data y Cloud Computing','MLOps y sistemas de IA en producción'],['Transformación digital','Automatización inteligente','IA generativa y sistemas agénticos','Integración de sistemas inteligentes','Gobernanza y riesgos de IA','Evaluación de impacto organizacional']]],
-     ['Modalidad',['','100 % virtual']],
-     ['Duración',['','4 ciclos · 48 créditos']],
-     ['Inicio',['','5 de abril de 2027']]
+     ['Modalidad',['100 % virtual','100 % virtual']],
+     ['Duración',['4 ciclos','4 ciclos']],
+     ['Inicio',['5 de abril de 2027','5 de abril de 2027']]
     ]},
   quiz: [
    ['¿Qué te entusiasma más?','Escribir código y entrenar modelos','Rediseñar cómo trabaja un área con ayuda de la IA'],
@@ -580,13 +589,12 @@ const DATA = {
    ['Administración y negocios','Automatizar reportes y consultas con Python y modelos de lenguaje.'],
    ['Sector público','Integrar fuentes de datos abiertos y comunicar resultados con visualizaciones claras.'],
    ['Ingeniería e industria','Detectar patrones y valores atípicos en datos operativos.']],
-  herramientas: ['Python','Google Colab','Notebooks (Jupyter)','scikit-learn','Google Earth Engine','QGIS','NumPy','Pandas','SQL','Visualización de datos','APIs y JSON','Modelos de lenguaje vía Python','Imágenes satelitales','Datos ráster y vectoriales'],
   ruta: [
    ['Inscripción y pago','Solicita tu orden de pago y completa tu carpeta.','Contado o 1.ª cuota: hasta el 11 de enero'],
    ['Cursos 01 y 02','7 semanas de clases, 6 horas semanales por curso, por Google Meet.','Desde el 18 de enero de 2027'],
    ['Elección de maestría','Con promedio ponderado de 12 o más, eliges tu programa.','Al terminar los cursos'],
    ['Ingreso directo','Vacante en estricto orden de mérito; el área administrativa te contacta para el pago de la maestría.','Al publicarse el orden de mérito'],
-   ['Inicio de la maestría','Comienzas en Data Science o en IA para los Negocios.','IA para los Negocios: 5 de abril de 2027']],
+   ['Inicio de la maestría','Comienzas en Data Science o en IA para los Negocios.','5 de abril de 2027']],
   cifras: [['84','horas de formación'],['7','semanas de preparación'],['18 ene','inicio de clases'],['Virtual','por Meet, con grabaciones']],
   estructura: [['84','horas totales'],['42','horas por curso'],['14','sesiones por curso'],['3','horas por sesión'],['7','semanas de clases'],['6','horas semanales por curso']],
   cronograma: [['Fecha de inicio','Lunes 18 de enero de 2027'],['Duración','7 semanas de clases · 6 horas semanales por curso'],['Pago al contado o primera cuota','Hasta el 11 de enero de 2027'],['Cierre de inscripciones'],['Curso 01 · Python para Ciencia de Datos & IA Generativa','Jueves de 7:00 a 10:00 p. m. y sábados de 9:00 a. m. a 12:00 m.'],['Curso 02 · Introducción a Machine Learning y Teledetección','Miércoles y viernes de 7:00 a 10:00 p. m.'],['Modalidad','Virtual por Google Meet; las clases quedan grabadas']],
@@ -624,9 +632,6 @@ const DATA = {
         ['Clasificación de imágenes y validación espacial','Flujo de un mapa de cobertura; Random Forest y K-means; autocorrelación espacial; validación por bloques; exactitud global, del productor y del usuario.','Mapas de cobertura y uso del suelo, cultivos, cuerpos de agua y bosque/no bosque.'],
         ['Aplicaciones territoriales y fronteras','Detección de cambios; idea de CNN y U-Net; modelos fundacionales y embeddings geoespaciales; límites y uso responsable de mapas.','Minería ilegal y deforestación en Madre de Dios, lagunas de la Cordillera Blanca, inundaciones con SAR y crecimiento urbano de Lima.']]]
      ],
-     herramientas:['Google Colab','scikit-learn','Google Earth Engine','QGIS'],
-     datos:'Datos abiertos peruanos y latinoamericanos: Sentinel-2, Landsat, Sentinel-1, INEI, MINAM y SENAMHI.',
-     biblio:['James, Witten, Hastie, Tibshirani y Taylor. An Introduction to Statistical Learning with Applications in Python. Springer, 2023.','Géron. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, 3.ª ed. O’Reilly, 2022.','Chuvieco. Teledetección ambiental: la observación de la Tierra desde el espacio, 3.ª ed. Ariel, 2010.','Lillesand, Kiefer y Chipman. Remote Sensing and Image Interpretation, 7.ª ed. Wiley, 2015.','Cardille, Crowley, Saah y Clinton (eds.). Cloud-Based Remote Sensing with Google Earth Engine. Springer, 2024.','Belgiu y Drăguţ. Random forest in remote sensing: a review of applications and future directions. ISPRS J. Photogramm. Remote Sens., 114, 2016.','Olofsson et al. Good practices for estimating area and assessing accuracy of land change. Remote Sens. Environ., 148, 2014.','Roberts et al. Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography, 40, 2017.','Ploton et al. Spatial validation reveals poor predictive performance of large-scale ecological mapping models. Nat. Commun., 11, 2020.','Rey, Arribas-Bel y Wolf. Geographic Data Science with Python. Chapman & Hall/CRC, 2023.'],
      comp:['Distinguir problemas de regresión, clasificación, agrupamiento y reducción de dimensionalidad en situaciones reales.','Explicar cómo aprende un modelo: función de pérdida, optimización y generalización.','Aplicar, con cuadernos guiados, regresión lineal y logística, k-NN, árboles de decisión, Random Forest, K-means y PCA.','Evaluar modelos con métricas y esquemas de validación adecuados, reconociendo sobreajuste, desbalance de clases y fuga de datos.','Describir los datos de teledetección: sensores, bandas, resoluciones, ráster y vectorial, e índices espectrales.','Producir y validar un mapa temático simple considerando la autocorrelación espacial.','Analizar críticamente los alcances, límites y riesgos de usar modelos y mapas para tomar decisiones.'] }
   ],
   docentes:[
@@ -694,8 +699,6 @@ $('#cursos').innerHTML=DATA.cursos.map(c=>`
   ${temario(c)}
   <details><summary>Competencias ${c.silabo?'del curso':'esperadas <span class="badge">En validación docente</span>'}</summary><div class="in"><ul class="comp">${c.comp.map(x=>`<li>${x}</li>`).join('')}</ul></div></details>
   ${c.evaluacion?`<details><summary>Evaluación</summary><div class="in"><p>Escala vigesimal (0 a 20). <b>${c.evaluacion.formula}</b></p><table class="ev">${c.evaluacion.partes.map(p=>`<tr><th>${p[0]}</th><td>${p[1]}</td><td>${p[2]}</td></tr>`).join('')}</table></div></details>`:''}
-  ${c.herramientas?`<details><summary>Herramientas y datos</summary><div class="in"><div class="tools" style="margin:6px 0 12px">${c.herramientas.map(t=>`<span>${t}</span>`).join('')}</div><p>${c.datos}</p></div></details>`:''}
-  ${c.biblio?`<details><summary>Bibliografía</summary><div class="in"><ol class="bib">${c.biblio.map(b=>`<li>${b}</li>`).join('')}</ol></div></details>`:''}
  </div>
 </article>`).join('');
 
@@ -713,7 +716,6 @@ $('#qz').innerHTML=DATA.quiz.map((q,i)=>`<div class="qq"><p>${i+1}. ${q[0]}</p><
 function qRender(){
   const n=ans.filter(x=>x).length, ds=ans.filter(x=>x==='ds').length, mia=n-ds;
   if(n<ans.length){ $('#qres').innerHTML=`<p style="color:var(--mute)">Respondidas: ${n} de ${ans.length}</p>`; return; }
-  setK(ds>mia?'ds':'ia');
   const r= ds>mia ? ['Data Science','Tus respuestas apuntan a un perfil técnico: construir, entrenar y desplegar soluciones de datos e IA.',DATA.maestrias.mds]
          : ['IA para los Negocios','Tus respuestas apuntan a un perfil organizacional: llevar la IA a los procesos y medir su impacto.',DATA.maestrias.mia];
   $('#qres').innerHTML=`<h4>Te inclinas por la Maestría en ${r[0]}</h4><p>${r[1]}</p>${r[2]&&r[2]!=='#'?`<p style="margin-top:10px"><a class="m" style="font-weight:600;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--gold)" href="${r[2]}">Conocer la maestría</a></p>`:''}<p class="small">Es una orientación. Durante la pre-maestría conocerás ambos enfoques antes de elegir. <button class="linkb" type="button" id="qreset">Volver a empezar</button></p>`;
@@ -731,21 +733,17 @@ function cRender(){const n=document.querySelectorAll('#chk input:checked').lengt
 $('#chk').addEventListener('change',cRender);cRender();
 /* sectores, herramientas, ruta */
 $('#sect').innerHTML=DATA.sectores.map(([a,b])=>`<div><h4>${a}</h4><p>${b}</p></div>`).join('');
-$('#tools').innerHTML=DATA.herramientas.map(t=>`<span>${t}</span>`).join('');
 $('#tl').innerHTML=DATA.ruta.map(([a,b,f])=>`<div><b>${a}</b><span>${b}</span><em>${f||'Fecha por confirmar'}</em></div>`).join('');
+document.querySelectorAll('[data-mail]').forEach(a=>a.href='mailto:'+C.email);
 $('#faqList').innerHTML=DATA.faq.map(([t,qs])=>`<p class="fh">${t}</p>`+qs.map(([q,a])=>`<details><summary>${q}</summary><div class="in">${a}</div></details>`).join('')).join('');
 
 const A=DATA.asesoras;
-$('#seg').innerHTML=Object.entries(A).map(([k,a])=>`<button type="button" role="radio" data-k="${k}" aria-checked="false">${a.interes}</button>`).join('');
-function setK(k){
-  const a=A[k], wa='https://wa.me/'+a.whatsapp+'?text='+encodeURIComponent(C.mensaje);
-  document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-checked',b.dataset.k===k));
-  $('#who').innerHTML=`<span class="nm">${a.nombre}</span><span class="rl">Asesora de admisión · ${a.interes}</span>
-   <div class="bt">${a.formulario?`<a class="btn gold" href="${a.formulario}" target="_blank" rel="noopener">Llenar formulario de inscripción</a>`:''}<a class="btn ${a.formulario?'ghost':'gold'}" href="${wa}" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
-   <div class="ln">WhatsApp: <a href="${wa}" target="_blank" rel="noopener">${a.telefono}</a><br>Correo: <a href="mailto:${C.email}">${C.email}</a></div>`;
-}
-$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setK(b.dataset.k)});
-setK('ds');
+const waOf=a=>'https://wa.me/'+a.whatsapp+'?text='+encodeURIComponent(C.mensaje);
+const insHref=a=>a.formulario||waOf(a);
+$('#ins2').innerHTML=Object.values(A).map(a=>`<div><small>Me interesa</small><h3>${a.interes}</h3>
+ <a class="btn gold" href="${insHref(a)}" target="_blank" rel="noopener">${a.formulario?'Llenar formulario de inscripción':'Inscribirme por WhatsApp'}</a>
+ <div class="as">Asesora: <b>${a.nombre}</b><br>WhatsApp: <a href="${waOf(a)}" target="_blank" rel="noopener">${a.telefono}</a></div></div>`).join('');
+document.querySelectorAll('[data-ins]').forEach(el=>el.innerHTML=Object.values(A).map(a=>`<a class="btn" href="${insHref(a)}" target="_blank" rel="noopener">Inscribirme · ${a.interes}</a>`).join(''));
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));

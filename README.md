@@ -1,8 +1,10 @@
-# Maestría en Inteligencia Artificial Aplicado a los Negocios · Posgrado FIEECS–UNI
+# Posgrado FIEECS · UNI
 
-Sitio web informativo de la maestría (Unidad de Posgrado, Facultad de Ingeniería Económica, Estadística y Ciencias Sociales, Universidad Nacional de Ingeniería).
+Sitio de la Unidad de Posgrado FIEECS (Universidad Nacional de Ingeniería).
 
-- `index.html`: el sitio completo (HTML, estilos e interactividad en un solo archivo).
-- `img/`: fotografías del campus y de la plana docente.
+- `index.html`: portada Posgrado FIEECS
+- `ia-negocios.html`: Maestría en Inteligencia Artificial para los Negocios
+- `pre-maestria.html`: Pre-Maestría en Data Science e IA 2027-I (los datos editables están en el bloque `DATA` al final del archivo)
+- `img/`: imágenes y brochure PDF de la pre-maestría
 
-Publicado con GitHub Pages desde la rama `main`.
+Publicado con GitHub Pages: https://posgrado-fieecs-uni.github.io/maestria-ia-negocios/
