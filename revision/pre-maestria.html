@@ -249,6 +249,13 @@ footer img{height:38px}
 .rule .rt{display:block;font-weight:700;font:700 13.5px 'DM Sans';color:var(--violet);margin-bottom:6px}
 .rule p{font-size:17px;color:var(--ink)}
 .imp{padding-left:20px;max-width:780px;color:#3a4a60;margin:14px 0 30px}.imp li{margin:8px 0}
+.th{font-size:17px;color:var(--deep);margin:30px 0 4px}
+.sesion{font-size:15px;color:var(--mute);margin-bottom:8px}
+.uni{margin-top:22px}.uni h5{font:700 18px Archivo,'DM Sans',sans-serif;color:var(--violet);margin-bottom:2px}
+.uni h5 small{display:block;font:600 12.5px 'DM Sans';color:var(--gold);margin-bottom:2px}
+.ses{padding:0 0 16px;font-size:15px;color:#3a4a60}.ses .ap{margin-top:6px;color:var(--mute)}
+.ev{border-collapse:collapse;margin-top:10px;width:100%}.ev th,.ev td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.ev th{font:700 14px Archivo,'DM Sans';color:var(--violet);width:44px}.ev td:last-child{white-space:nowrap;font-weight:600;color:var(--deep)}
+.bib{padding-left:20px;font-size:14.5px}.bib li{margin:4px 0}
 
 .shell{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid #E3EDE8;color:#15211C}
 .shell .in{max-width:1200px;margin:0 auto;padding:12px 32px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
@@ -566,18 +573,18 @@ const DATA = {
    ['Administración y negocios','Automatizar reportes y consultas con Python y modelos de lenguaje.'],
    ['Sector público','Integrar fuentes de datos abiertos y comunicar resultados con visualizaciones claras.'],
    ['Ingeniería e industria','Detectar patrones y valores atípicos en datos operativos.']],
-  herramientas: ['Python','Notebooks (Jupyter)','NumPy','Pandas','SQL','Visualización de datos','APIs y JSON','Modelos de lenguaje vía Python','Modelos de Machine Learning','Imágenes satelitales','Datos ráster y vectoriales'],
+  herramientas: ['Python','Google Colab','Notebooks (Jupyter)','scikit-learn','Google Earth Engine','QGIS','NumPy','Pandas','SQL','Visualización de datos','APIs y JSON','Modelos de lenguaje vía Python','Imágenes satelitales','Datos ráster y vectoriales'],
   ruta: [
    ['Inscripción y pago','Solicita tu orden de pago y completa tu carpeta.','Contado o 1.ª cuota: hasta el 11 de enero'],
-   ['Cursos 01 y 02','84 horas en 7 semanas, por Google Meet.','Desde el 18 de enero de 2027'],
+   ['Cursos 01 y 02','En paralelo: 4 sesiones por semana, por Google Meet.','Desde el 18 de enero de 2027'],
    ['Elección de maestría','Con promedio ponderado de 12 o más, eliges tu programa.','Al terminar los cursos'],
    ['Ingreso directo','Vacante en estricto orden de mérito; el área administrativa te contacta para el pago de la maestría.','Al publicarse el orden de mérito'],
    ['Inicio de la maestría','Comienzas en Data Science o en IA para los Negocios.','IA para los Negocios: 5 de abril de 2027']],
   cifras: [['84','horas de formación'],['7','semanas de preparación'],['18 ene','inicio de clases'],['Virtual','por Meet, con grabaciones']],
   estructura: [['84','horas totales'],['42','horas por curso'],['14','sesiones por curso'],['3','horas por sesión'],['7','semanas'],['≈12','horas de clase por semana']],
-  cronograma: [['Fecha de inicio','Lunes 18 de enero de 2027'],['Duración','7 semanas'],['Pago al contado o primera cuota','Hasta el 11 de enero de 2027'],['Fecha de finalización'],['Cierre de inscripciones'],['Curso 01 · días y horario'],['Curso 02 · días y horario'],['Modalidad','Virtual por Google Meet; las clases quedan grabadas']],
+  cronograma: [['Fecha de inicio','Lunes 18 de enero de 2027'],['Duración','7 semanas'],['Pago al contado o primera cuota','Hasta el 11 de enero de 2027'],['Fecha de finalización','Sábado 6 de marzo de 2027 (estimada, según el calendario de sesiones)'],['Cierre de inscripciones'],['Curso 01 · Python para Ciencia de Datos & IA Generativa','Jueves de 7:00 a 10:00 p. m. y sábados de 9:00 a. m. a 12:00 m.'],['Curso 02 · Introducción a Machine Learning y Teledetección','Miércoles y viernes de 7:00 a 10:00 p. m.'],['Modalidad','Virtual por Google Meet; las clases quedan grabadas']],
   cursos: [
-   { n:'01', titulo:'Python para Ciencia de Datos & IA Generativa', docente:'Melba Torres', horas:42, img:'img/pre_python.jpg', alt:'Laptop con Python y visualizaciones de datos',
+   { n:'01', titulo:'Python para Ciencia de Datos & IA Generativa', docente:'Melba Torres', horas:42, horario:'Jue 7–10 p. m. · Sáb 9 a. m.–12 m.', img:'img/pre_python.jpg', alt:'Laptop con Python y visualizaciones de datos',
      sumilla:'Desarrolla los fundamentos computacionales para el análisis de datos y el uso de inteligencia artificial generativa: programación en Python, manipulación y visualización de datos, automatización de tareas analíticas e integración de modelos de lenguaje en aplicaciones.',
      modulos:[
       ['Fundamentos de Python','Entornos y notebooks, variables, operadores y tipos de datos, estructuras de control, listas, diccionarios y funciones, programación modular.'],
@@ -587,16 +594,34 @@ const DATA = {
       ['Fundamentos de IA generativa','Modelos de lenguaje, tokens y embeddings, ingeniería de prompts, capacidades y limitaciones, evaluación de respuestas.'],
       ['Aplicaciones con IA generativa','Integración de modelos de lenguaje con Python, respuestas estructuradas, introducción a asistentes inteligentes y a RAG, aplicaciones en procesos analíticos.']],
      comp:['Programar soluciones analíticas básicas en Python.','Preparar, transformar y explorar conjuntos de datos.','Interpretar información mediante visualización.','Automatizar tareas de procesamiento.','Comprender el funcionamiento básico de los modelos generativos.','Integrar herramientas de IA generativa en aplicaciones sencillas.'] },
-   { n:'02', titulo:'Introducción a Machine Learning y Teledetección', docente:'Kevin Fernandez', horas:42, img:'img/pre_teledeteccion.jpg', alt:'Imagen satelital con clasificación espectral del territorio',
-     sumilla:'Introduce los fundamentos matemáticos, estadísticos y computacionales del aprendizaje automático: aprendizaje supervisado y no supervisado, entrenamiento, validación e interpretación de modelos. Presenta además la teledetección y el análisis de imágenes satelitales como campos de aplicación.',
-     modulos:[
-      ['Fundamentos de Machine Learning','Representación de datos, tipos de problemas, aprendizaje supervisado y no supervisado, fundamentos matemáticos y estadísticos, variables predictoras y objetivo, funciones de pérdida.'],
-      ['Regresión y clasificación','Regresión lineal y logística, árboles de decisión, Random Forest, introducción al modelamiento predictivo.'],
-      ['Aprendizaje no supervisado','Agrupamiento, K-means, reconocimiento de patrones, introducción a la reducción de dimensionalidad.'],
-      ['Validación e interpretación','Datos de entrenamiento y prueba, métricas de regresión y clasificación, validación cruzada, sobreajuste y generalización, comparación de modelos.'],
-      ['Teledetección y datos geoespaciales','Fundamentos de teledetección, imágenes satelitales, datos ráster y vectoriales, bandas espectrales, resolución espacial y temporal, índices espectrales.'],
-      ['Machine Learning aplicado a imágenes','Extracción de características, clasificación de imágenes satelitales, análisis espacial, validación espacial, aplicaciones territoriales, industriales y ambientales.']],
-     comp:['Comprender los fundamentos del aprendizaje automático.','Implementar modelos predictivos básicos.','Evaluar e interpretar modelos de Machine Learning.','Comprender la estructura de los datos geoespaciales.','Reconocer aplicaciones de IA en el procesamiento de imágenes satelitales.'] }
+   { n:'02', titulo:'Introducción a Machine Learning y Teledetección', docente:'Kevin Fernandez', horas:42, horario:'Mié y vie 7–10 p. m.', img:'img/pre_teledeteccion.jpg', alt:'Imagen satelital con clasificación espectral del territorio', silabo:true,
+     sumilla:'Explica cómo los modelos aprenden de los datos para predecir y reconocer patrones, y cómo esas ideas se aplican al análisis de imágenes satelitales y datos geoespaciales. El enfoque es conceptual: qué hace cada modelo, cuándo usarlo y cómo saber si funciona, con una idea matemática mínima y casos de negocios, finanzas, salud pública, agricultura, minería, ambiente y gestión territorial. Se cursa en paralelo con Python para Ciencia de Datos & IA Generativa.',
+     sesion:'Cada sesión de 3 horas combina 1.5 h de conceptos e intuición, 1 h de demostración o caso guiado y 0.5 h de actividad práctica.',
+     unidades:[
+      ['Fundamentos del aprendizaje automático',[
+        ['Aprender de datos: panorama del machine learning','IA, ML, deep learning e IA generativa; tipos de aprendizaje; ciclo de un proyecto: problema, datos, modelo, evaluación y uso.','Fuga de clientes, fraude con tarjetas, segmentación de mercados y alertas de deforestación.'],
+        ['Representación de datos y espacio de características','Matriz X–y; variables numéricas y categóricas; codificación y escalado; distancia y similitud; la imagen multiespectral como tensor.','Perfil de clientes bancarios, sensores de calidad del aire y una escena Sentinel-2 como tabla de píxeles por bandas.'],
+        ['Bases estadísticas y matemáticas mínimas','Vectores, producto punto y norma; media, varianza, covarianza y correlación; probabilidad condicional; correlación frente a causalidad.','Precipitación y rendimiento agrícola, variabilidad de ventas y riesgo crediticio como probabilidad.'],
+        ['Cómo aprende un modelo: pérdida y optimización','MSE, MAE y entropía cruzada; riesgo empírico; descenso de gradiente; regularización L1 y L2; compromiso sesgo–varianza.','Elegir la pérdida según el costo del error en precios de vivienda y en fallas de equipos.']]],
+      ['Aprendizaje supervisado y validación',[
+        ['Regresión: predecir valores continuos','Regresión lineal simple y múltiple; coeficientes, supuestos y residuos; Ridge y Lasso; RMSE, MAE y R².','Precio de viviendas en Lima, demanda eléctrica, rendimiento de cultivos con NDVI y biomasa forestal.'],
+        ['Clasificación: predecir categorías','Regresión logística y umbral de decisión; frontera de decisión; k vecinos más cercanos (k-NN); clasificación binaria y multiclase.','Morosidad crediticia, spam, deserción estudiantil y tipo de cobertura de un píxel.'],
+        ['Árboles de decisión y Random Forest','Particiones, impureza y profundidad; bagging y Random Forest; importancia de variables; idea de boosting (XGBoost, LightGBM).','Reglas de negocio interpretables, scoring de riesgo, predicción de fallas y clasificación en teledetección.'],
+        ['Validación, métricas e interpretación','Validación cruzada k-fold; matriz de confusión, precisión, recall, F1 y ROC-AUC; clases desbalanceadas; fuga de datos; idea de SHAP.','Por qué un 99 % de accuracy no sirve para detectar fraude y cómo explicar modelos a quien decide. Evaluación parcial.']]],
+      ['Aprendizaje no supervisado',[
+        ['Agrupamiento: encontrar grupos sin etiquetas','K-means y elección de k (codo, silueta); clustering jerárquico y dendrograma; idea de DBSCAN.','Segmentación de clientes, tipologías de distritos con datos censales y zonificación agroclimática.'],
+        ['Reducción de dimensionalidad','Maldición de la dimensionalidad; PCA y varianza explicada; t-SNE y UMAP para visualizar; reducir antes de agrupar o clasificar.','Síntesis de indicadores socioeconómicos, compresión de bandas espectrales y detección de cambios entre dos fechas.']]],
+      ['Teledetección y machine learning',[
+        ['Fundamentos de teledetección y datos geoespaciales','Espectro y firma espectral; sensores ópticos y radar SAR; Landsat, Sentinel-1 y Sentinel-2; resoluciones; datos ráster y vectoriales; coordenadas.','Vegetación en el infrarrojo cercano y radar en la Amazonía nublada y en inundaciones.'],
+        ['Índices espectrales y extracción de características','Composiciones de bandas; NDVI, NDWI/MNDWI, NBR y NDBI; series temporales; elevación, pendiente y textura; de polígonos a tabla de entrenamiento.','Sequía agrícola en la costa, áreas quemadas, lagunas glaciares y expansión urbana.'],
+        ['Clasificación de imágenes y validación espacial','Flujo de un mapa de cobertura; Random Forest y K-means; autocorrelación espacial; validación por bloques; exactitud global, del productor y del usuario.','Mapas de cobertura y uso del suelo, cultivos, cuerpos de agua y bosque/no bosque.'],
+        ['Aplicaciones territoriales y fronteras','Detección de cambios; idea de CNN y U-Net; modelos fundacionales y embeddings geoespaciales; límites y uso responsable de mapas.','Minería ilegal y deforestación en Madre de Dios, lagunas de la Cordillera Blanca, inundaciones con SAR y crecimiento urbano de Lima. Exposición de mini-proyectos.']]]
+     ],
+     evaluacion:{formula:'Nota final = 0.30 PG + 0.20 CC + 0.20 EP + 0.30 MP', partes:[['PG','Prácticas guiadas en Google Colab y Google Earth Engine (sesiones 2 a 13)','30 %'],['CC','Cuatro cuestionarios conceptuales, uno por unidad (sesiones 4, 8, 10 y 13)','20 %'],['EP','Evaluación parcial (sesión 8)','20 %'],['MP','Mini-proyecto aplicado: modelo o mapa temático validado, informe breve y exposición (sesión 14)','30 %']]},
+     herramientas:['Google Colab','scikit-learn','Google Earth Engine','QGIS'],
+     datos:'Datos abiertos peruanos y latinoamericanos: Sentinel-2, Landsat, Sentinel-1, INEI, MINAM y SENAMHI.',
+     biblio:['James, Witten, Hastie, Tibshirani y Taylor. An Introduction to Statistical Learning with Applications in Python. Springer, 2023.','Géron. Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, 3.ª ed. O’Reilly, 2022.','Chuvieco. Teledetección ambiental: la observación de la Tierra desde el espacio, 3.ª ed. Ariel, 2010.','Lillesand, Kiefer y Chipman. Remote Sensing and Image Interpretation, 7.ª ed. Wiley, 2015.','Cardille, Crowley, Saah y Clinton (eds.). Cloud-Based Remote Sensing with Google Earth Engine. Springer, 2024.','Belgiu y Drăguţ. Random forest in remote sensing: a review of applications and future directions. ISPRS J. Photogramm. Remote Sens., 114, 2016.','Olofsson et al. Good practices for estimating area and assessing accuracy of land change. Remote Sens. Environ., 148, 2014.','Roberts et al. Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure. Ecography, 40, 2017.','Ploton et al. Spatial validation reveals poor predictive performance of large-scale ecological mapping models. Nat. Commun., 11, 2020.','Rey, Arribas-Bel y Wolf. Geographic Data Science with Python. Chapman & Hall/CRC, 2023.'],
+     comp:['Distinguir problemas de regresión, clasificación, agrupamiento y reducción de dimensionalidad en situaciones reales.','Explicar cómo aprende un modelo: función de pérdida, optimización y generalización.','Aplicar, con cuadernos guiados, regresión lineal y logística, k-NN, árboles de decisión, Random Forest, K-means y PCA.','Evaluar modelos con métricas y esquemas de validación adecuados, reconociendo sobreajuste, desbalance de clases y fuga de datos.','Describir los datos de teledetección: sensores, bandas, resoluciones, ráster y vectorial, e índices espectrales.','Producir y validar un mapa temático simple considerando la autocorrelación espacial.','Analizar críticamente los alcances, límites y riesgos de usar modelos y mapas para tomar decisiones.'] }
   ],
   docentes:[
    { nombre:'Melba Torres', foto:'img/pre_melba.jpg', rol:'Docente del curso Python para Ciencia de Datos & IA Generativa', lineas:'Aprendizaje por refuerzo · IA generativa · Sistemas inteligentes',
@@ -617,6 +642,7 @@ const DATA = {
     ['¿Necesito experiencia en inteligencia artificial?','No. El programa no exige conocimientos avanzados de Machine Learning ni de IA.'],
     ['¿Cuántos cursos debo llevar?','Dos: Python para Ciencia de Datos & IA Generativa e Introducción a Machine Learning y Teledetección.'],
     ['¿Cuánto dura el programa?','84 horas en total: 42 por curso, en 14 sesiones de 3 horas por curso, durante 7 semanas. Las clases inician el 18 de enero de 2027.'],
+    ['¿Cuáles son los horarios?','Python para Ciencia de Datos & IA Generativa: jueves de 7:00 a 10:00 p. m. y sábados de 9:00 a. m. a 12:00 m. Introducción a Machine Learning y Teledetección: miércoles y viernes de 7:00 a 10:00 p. m. Ambos cursos se llevan en paralelo.'],
     ['¿Cuál es la modalidad de enseñanza?','Virtual, por Google Meet. Las clases quedan grabadas a disposición de los alumnos.']]],
    ['Sobre el ingreso a las maestrías',[
     ['¿Debo elegir mi maestría antes de inscribirme?','No. Primero cursas la pre-maestría y después eliges.'],
@@ -653,15 +679,19 @@ $('#facts').innerHTML=DATA.cifras.map(([a,b])=>`<div><b>${a}</b><span>${b}</span
 $('#struct').innerHTML=DATA.estructura.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
 $('#crono').innerHTML=DATA.cronograma.map(([k,v])=>`<tr><th>${k}</th><td class="${v?'':'p'}">${v||'Por confirmar'}</td></tr>`).join('');
 
+const temario=c=>c.unidades?`<h4 class="th">Temario por unidad y sesión</h4><p class="sesion">${c.sesion}</p>`+(()=>{let k=0;return c.unidades.map((u,ui)=>`<div class="uni"><h5><small>Unidad ${['I','II','III','IV'][ui]}</small>${u[0]}</h5><div class="mods">${u[1].map(x=>{k++;return `<details><summary><small>Sesión ${k}</small>${x[0]}</summary><div class="ses"><p>${x[1]}</p><p class="ap"><b>Aplicaciones:</b> ${x[2]}</p></div></details>`}).join('')}</div></div>`).join('')})()
+ :`<h4 class="th">Temario por módulo</h4><div class="mods" style="margin-top:6px">${c.modulos.map((m,i)=>`<details><summary><small>Módulo ${i+1}</small>${m[0]}</summary><ul>${m[1].replace(/\.$/,'').split(', ').map(x=>`<li>${x.charAt(0).toUpperCase()+x.slice(1)}</li>`).join('')}</ul></details>`).join('')}</div>`;
 $('#cursos').innerHTML=DATA.cursos.map(c=>`
 <article class="curso">
  <div class="head"><img src="${c.img}" alt="${c.alt}" loading="lazy"><div class="wrap"><small>Curso ${c.n}</small><h3>${c.titulo}</h3></div></div>
  <div class="wrap body reveal">
-  <div class="meta"><div><span>Docente</span>${c.docente}</div><div><span>Duración</span>${c.horas} horas</div></div>
+  <div class="meta"><div><span>Docente</span>${c.docente}</div><div><span>Duración</span>${c.horas} horas · 14 sesiones</div>${c.horario?`<div><span>Horario</span>${c.horario}</div>`:''}</div>
   <p class="lead narrow">${c.sumilla}</p>
-  <h4 style="font-size:17px;color:var(--deep);margin:30px 0 4px">Temario por módulo</h4>
-  <div class="mods" style="margin-top:6px">${c.modulos.map((m,i)=>`<details><summary><small>Módulo ${i+1}</small>${m[0]}</summary><ul>${m[1].replace(/\.$/,'').split(', ').map(x=>`<li>${x.charAt(0).toUpperCase()+x.slice(1)}</li>`).join('')}</ul></details>`).join('')}</div>
-  <details><summary>Competencias esperadas <span class="badge">En validación docente</span></summary><div class="in"><ul class="comp">${c.comp.map(x=>`<li>${x}</li>`).join('')}</ul></div></details>
+  ${temario(c)}
+  <details><summary>Competencias ${c.silabo?'del curso':'esperadas <span class="badge">En validación docente</span>'}</summary><div class="in"><ul class="comp">${c.comp.map(x=>`<li>${x}</li>`).join('')}</ul></div></details>
+  ${c.evaluacion?`<details><summary>Evaluación</summary><div class="in"><p>Escala vigesimal (0 a 20). <b>${c.evaluacion.formula}</b></p><table class="ev">${c.evaluacion.partes.map(p=>`<tr><th>${p[0]}</th><td>${p[1]}</td><td>${p[2]}</td></tr>`).join('')}</table></div></details>`:''}
+  ${c.herramientas?`<details><summary>Herramientas y datos</summary><div class="in"><div class="tools" style="margin:6px 0 12px">${c.herramientas.map(t=>`<span>${t}</span>`).join('')}</div><p>${c.datos}</p></div></details>`:''}
+  ${c.biblio?`<details><summary>Bibliografía</summary><div class="in"><ol class="bib">${c.biblio.map(b=>`<li>${b}</li>`).join('')}</ol></div></details>`:''}
  </div>
 </article>`).join('');
 
