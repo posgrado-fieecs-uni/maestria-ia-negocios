@@ -172,6 +172,13 @@ details .in{padding:0 0 22px;font-size:15.5px;color:#3a4a60}
 .fin .who{font-size:15.5px;line-height:2}
 .fin .who b{font-family:Archivo}
 .cover{width:100%;max-width:300px;box-shadow:0 18px 40px rgba(0,0,0,.35);border-radius:4px;margin:0 auto 18px}
+.seg{display:inline-flex;margin-top:26px;padding:4px;border-radius:999px;background:rgba(255,255,255,.12)}
+.seg button{border:0;background:none;color:#fff;font:600 15px 'DM Sans';padding:10px 20px;border-radius:999px;cursor:pointer}
+.seg button[aria-checked=true]{background:#fff;color:var(--navy)}
+.who .nm{font:700 22px Archivo,'DM Sans',sans-serif;display:block}
+.who .rl{opacity:.8;font-size:14.5px;display:block;margin-bottom:16px}
+.who .bt{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.who .ln{font-size:15px;line-height:1.9}
 .bro{display:grid;grid-template-columns:200px 1fr;gap:34px;align-items:center;margin-top:46px;padding-top:42px;border-top:1px solid rgba(255,255,255,.25)}
 .bro img{box-shadow:0 12px 28px rgba(0,0,0,.35);border-radius:3px}
 footer{background:#14304f;color:#cbd6e6;padding:30px 0;font-size:14px}
@@ -306,7 +313,6 @@ html{scroll-padding-top:128px}
   <div class="cta">
    <a class="btn gold" data-enroll href="#inscripciones">Inscríbete aquí</a>
    <a class="btn ghost" data-brochure href="#">Descargar brochure</a>
-   <a class="btn ghost" data-wa href="#">Solicitar información por WhatsApp</a>
   </div>
   <div class="facts" id="facts"></div>
  </div>
@@ -491,7 +497,7 @@ html{scroll-padding-top:128px}
   <p class="narrow" style="color:var(--mute)">Los importes corresponden al programa completo de la pre-maestría, con ambos cursos. No corresponden al costo de la maestría posterior.</p>
   <h3 style="margin-top:46px">Cómo pagar</h3>
   <ol class="pay">
-   <li>Solicita tu orden de pago al correo <b>info.posgrado.fieecs@uni.edu.pe</b> o al <b>+51 968 744 060</b>, indicando tu nombre completo, DNI y el monto a pagar. Si necesitas factura, incluye el RUC y los datos de la persona o empresa.</li>
+   <li>Solicita tu orden de pago al correo <b>info.posgrado.fieecs@uni.edu.pe</b> o al WhatsApp de tu asesora (ver <a href="#inscripciones">Inscripciones</a>), indicando tu nombre completo, DNI y el monto a pagar. Si necesitas factura, incluye el RUC y los datos de la persona o empresa.</li>
    <li>Realiza el pago con la orden recibida.</li>
    <li>Envía tu transferencia o comprobante de pago para ser considerado en la lista de participantes.</li>
    <li>Recibirás la carpeta de inscripción.</li>
@@ -503,7 +509,7 @@ html{scroll-padding-top:128px}
    <li>El reembolso procede con la retención del 15 % por gastos administrativos y debe ser justificado. El reembolso o la reserva proceden siempre que se soliciten antes del inicio de clases.</li>
    <li>La Unidad de Posgrado se reserva el derecho de cambiar al docente por fuerza mayor o por disponibilidad del profesor, cuidando que la calidad de la pre-maestría no se vea afectada. Todo cambio se comunicará con anticipación.</li>
   </ul>
-  <a class="btn wa" data-wa href="#">Solicitar mi orden de pago</a>
+  <a class="btn wa" href="#inscripciones">Solicitar mi orden de pago</a>
   <a class="btn line" data-brochure href="#" style="margin-left:8px">Ver brochure</a>
  </div>
 </section>
@@ -522,13 +528,10 @@ html{scroll-padding-top:128px}
   <div class="grid reveal">
    <div>
     <h2>Inscripciones e informes</h2><span class="gold"></span>
-    <p class="lead" style="color:#fff">Escríbenos y te ayudamos con tu inscripción, tu orden de pago y cualquier duda sobre el programa.</p>
-    <div class="cta">
-     <a class="btn gold" data-wa href="#">Escribir por WhatsApp</a>
-     <a class="btn ghost" data-mail href="#">Enviar un correo</a>
-    </div>
+    <p class="lead" style="color:#fff">Elige la maestría que más te interesa y te atenderá su asesora: inscripción, orden de pago y cualquier duda. Es solo tu interés inicial; la elección definitiva la haces al aprobar la pre-maestría.</p>
+    <div class="seg" role="radiogroup" aria-label="Maestría de interés" id="seg"></div>
    </div>
-   <div class="who" id="who"></div>
+   <div class="who" id="who" aria-live="polite"></div>
   </div>
   <div class="bro reveal">
    <img src="img/pre_portada.jpg" alt="Portada del brochure de la Pre-Maestría 2027-I" loading="lazy">
@@ -543,7 +546,11 @@ html{scroll-padding-top:128px}
 <script>
 /* ===== DATOS EDITABLES: todo lo que cambia vive aquí ===== */
 const DATA = {
-  contacto: { nombre:'Srta. Stephany', cargo:'Informes e inscripciones', whatsapp:'51968744060', telefono:'+51 968 744 060', email:'info.posgrado.fieecs@uni.edu.pe',
+  asesoras: {
+    ds:{ interes:'Data Science', nombre:'Srta. Stephany', whatsapp:'51968744060', telefono:'+51 968 744 060', formulario:'https://wkf.ms/3SmGbXO' },
+    ia:{ interes:'IA para los Negocios', nombre:'Srta. Luz Medina', whatsapp:'51941694239', telefono:'+51 941 694 239', formulario:'' }  // formulario pendiente
+  },
+  contacto: { email:'info.posgrado.fieecs@uni.edu.pe',
     mensaje:'Hola, estoy interesado(a) en la Pre-Maestría en Data Science e Inteligencia Artificial 2027-I de la UNI. Me gustaría recibir información sobre los cursos y el proceso de inscripción.' },
   formularioInscripcion: '',               // si existe formulario real, se pone aquí
   brochure: 'img/Brochure_PreMaestria_2027-I.pdf',
@@ -657,17 +664,15 @@ const DATA = {
     ['¿Puedo pagar en cuotas?','Sí. La primera cuota, hasta el 11 de enero de 2027 (una semana antes del inicio); la segunda, después de un mes de iniciado el programa.'],
     ['¿El precio incluye ambos cursos?','Sí. Es el costo del programa completo de la pre-maestría.'],
     ['¿El precio incluye los estudios de maestría?','No. Corresponde solo a la pre-maestría.'],
-    ['¿Cómo solicito una orden de pago?','Escribe a info.posgrado.fieecs@uni.edu.pe o al +51 968 744 060 con tu nombre completo, DNI y el monto. Si necesitas factura, agrega el RUC y los datos de la empresa.'],
-    ['¿Cómo me inscribo?','Pide tu orden de pago, paga, envía el comprobante y completa la carpeta de inscripción que te enviaremos.'],
+    ['¿Cómo solicito una orden de pago?','Escribe a info.posgrado.fieecs@uni.edu.pe o al WhatsApp de tu asesora (sección Inscripciones) con tu nombre completo, DNI y el monto. Si necesitas factura, agrega el RUC y los datos de la empresa.'],
+    ['¿Cómo me inscribo?','Llena el formulario de inscripción, pide tu orden de pago, paga, envía el comprobante y completa la carpeta de inscripción que te enviaremos.'],
     ['¿Hay reembolso?','Sí, con retención del 15 % por gastos administrativos y de forma justificada, siempre que lo solicites antes del inicio de clases. También puedes pedir una reserva.'],
-    ['¿Con quién puedo comunicarme?','Con la encargada de informes, por WhatsApp o por el correo institucional indicado en esta página.']]]
+    ['¿Con quién puedo comunicarme?','Si te interesa Data Science, con la Srta. Stephany; si te interesa IA para los Negocios, con la Srta. Luz Medina. Encontrarás sus WhatsApp en la sección Inscripciones. El correo info.posgrado.fieecs@uni.edu.pe es común para ambas.']]]
   ]
 };
 
 /* ===== Render ===== */
 const C=DATA.contacto, $=s=>document.querySelector(s), E=t=>t.replace(/&/g,'&amp;');
-const wa='https://wa.me/'+C.whatsapp+'?text='+encodeURIComponent(C.mensaje);
-document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa;a.target='_blank';a.rel='noopener'});
 document.querySelectorAll('[data-mail]').forEach(a=>a.href='mailto:'+C.email+'?subject='+encodeURIComponent('Pre-Maestría en Data Science e IA 2027-I'));
 document.querySelectorAll('[data-brochure]').forEach(a=>{a.href=DATA.brochure});
 document.querySelectorAll('[data-enroll]').forEach(a=>{ if(DATA.formularioInscripcion){a.href=DATA.formularioInscripcion;a.target='_blank'} });
@@ -708,6 +713,7 @@ $('#qz').innerHTML=DATA.quiz.map((q,i)=>`<div class="qq"><p>${i+1}. ${q[0]}</p><
 function qRender(){
   const n=ans.filter(x=>x).length, ds=ans.filter(x=>x==='ds').length, mia=n-ds;
   if(n<ans.length){ $('#qres').innerHTML=`<p style="color:var(--mute)">Respondidas: ${n} de ${ans.length}</p>`; return; }
+  setK(ds>mia?'ds':'ia');
   const r= ds>mia ? ['Data Science','Tus respuestas apuntan a un perfil técnico: construir, entrenar y desplegar soluciones de datos e IA.',DATA.maestrias.mds]
          : ['IA para los Negocios','Tus respuestas apuntan a un perfil organizacional: llevar la IA a los procesos y medir su impacto.',DATA.maestrias.mia];
   $('#qres').innerHTML=`<h4>Te inclinas por la Maestría en ${r[0]}</h4><p>${r[1]}</p>${r[2]&&r[2]!=='#'?`<p style="margin-top:10px"><a class="m" style="font-weight:600;color:var(--navy);text-decoration:none;border-bottom:2px solid var(--gold)" href="${r[2]}">Conocer la maestría</a></p>`:''}<p class="small">Es una orientación. Durante la pre-maestría conocerás ambos enfoques antes de elegir. <button class="linkb" type="button" id="qreset">Volver a empezar</button></p>`;
@@ -729,7 +735,17 @@ $('#tools').innerHTML=DATA.herramientas.map(t=>`<span>${t}</span>`).join('');
 $('#tl').innerHTML=DATA.ruta.map(([a,b,f])=>`<div><b>${a}</b><span>${b}</span><em>${f||'Fecha por confirmar'}</em></div>`).join('');
 $('#faqList').innerHTML=DATA.faq.map(([t,qs])=>`<p class="fh">${t}</p>`+qs.map(([q,a])=>`<details><summary>${q}</summary><div class="in">${a}</div></details>`).join('')).join('');
 
-$('#who').innerHTML=`<b>${C.nombre}</b> · ${C.cargo}<br>WhatsApp: <a href="${wa}" target="_blank" rel="noopener">${C.telefono}</a><br>Correo: <a href="mailto:${C.email}">${C.email}</a><br>Unidad de Posgrado FIEECS-UNI`;
+const A=DATA.asesoras;
+$('#seg').innerHTML=Object.entries(A).map(([k,a])=>`<button type="button" role="radio" data-k="${k}" aria-checked="false">${a.interes}</button>`).join('');
+function setK(k){
+  const a=A[k], wa='https://wa.me/'+a.whatsapp+'?text='+encodeURIComponent(C.mensaje);
+  document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-checked',b.dataset.k===k));
+  $('#who').innerHTML=`<span class="nm">${a.nombre}</span><span class="rl">Asesora de admisión · ${a.interes}</span>
+   <div class="bt">${a.formulario?`<a class="btn gold" href="${a.formulario}" target="_blank" rel="noopener">Llenar formulario de inscripción</a>`:''}<a class="btn ${a.formulario?'ghost':'gold'}" href="${wa}" target="_blank" rel="noopener">Escribir por WhatsApp</a></div>
+   <div class="ln">WhatsApp: <a href="${wa}" target="_blank" rel="noopener">${a.telefono}</a><br>Correo: <a href="mailto:${C.email}">${C.email}</a></div>`;
+}
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setK(b.dataset.k)});
+setK('ds');
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
