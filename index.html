@@ -42,7 +42,9 @@ html{scroll-padding-top:128px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:8px;font:600 16px 'DM Sans';text-decoration:none;border:1.5px solid #00533E;cursor:pointer}
 .btn.p{background:#00533E;color:#fff}.btn.p:hover{background:#003A2B;color:#fff}
 .btn.o{color:#00533E}.btn.o:hover{background:#E3EDE8}
-.hero{padding:96px 0 72px}
+.hero{padding:72px 0 80px}
+.hg{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.himg{width:100%;height:auto;border-radius:14px;box-shadow:0 18px 40px rgba(0,58,43,.12)}
 .hero h1{font-size:clamp(42px,6vw,76px);font-weight:800;color:#003A2B;max-width:14ch}
 .hero p{font-size:20px;color:#2C3A34;max-width:36em;margin-top:24px}
 .hero .nums{display:flex;gap:14px 44px;flex-wrap:wrap;margin-top:44px;padding-top:26px;border-top:1px solid #E3EDE8}
@@ -88,20 +90,19 @@ footer{background:#003A2B;color:#d6e6df;padding:56px 0 36px;font-size:15px}
 footer .g{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
 footer b{color:#fff;font-family:Archivo,'DM Sans'}footer a{color:#fff}
 footer img{height:46px;margin-bottom:14px}
-@media(max-width:860px){.prog{grid-template-columns:1fr;gap:24px}.prog:nth-of-type(even) .img{order:0}.flow{grid-template-columns:1fr}.flow .arrow{display:none}footer .g{grid-template-columns:1fr}.hero{padding:56px 0 48px}section{padding:60px 0}.shell .in .cta{display:none}}
+@media(max-width:860px){.prog{grid-template-columns:1fr;gap:24px}.prog:nth-of-type(even) .img{order:0}.flow{grid-template-columns:1fr}.flow .arrow{display:none}footer .g{grid-template-columns:1fr}.hero{padding:48px 0 56px}.hg{grid-template-columns:1fr;gap:32px}section{padding:60px 0}.shell .in .cta{display:none}}
 </style></head><body>
 <div class="shell"><div class="in">
 <a class="brand" href="index.html"><img src="img/logo.png" alt="Universidad Nacional de Ingeniería"><div><b>Posgrado FIEECS</b><span>Universidad Nacional de Ingeniería</span></div></a>
 <div class="pm" id="pm"><button type="button" aria-expanded="false" id="pmb">Programas <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
 <div class="dd"><a href="index.html" class="on">Todos los programas</a><a href="ia-negocios.html" class="">Maestría en IA para los Negocios<small>Admisión 2027-I abierta</small></a><a href="pre-maestria.html" class="">Pre-Maestría en Data Science e IA<small>Convocatoria 2027-I · acceso a dos maestrías</small></a><div class="soon">Maestría en Data Science<br>Maestría en Ciencias e Ingeniería Estadística<br>Doctorado en Ciencias e Ingeniería Estadística<i>Pronto en este sitio</i></div></div></div>
 </div></div>
-<section class="hero" style="padding-bottom:72px"><div class="wrap">
+<section class="hero"><div class="wrap hg"><div>
 <p style="font:600 17px Archivo,'DM Sans';color:#00533E;margin:0">Universidad Nacional de Ingeniería · FIEECS</p>
 <h1 style="margin-top:18px">Posgrado FIEECS</h1>
 <p>Programas de posgrado en datos, inteligencia artificial y estadística, de la Facultad de Ingeniería Económica, Estadística y Ciencias Sociales de la UNI.</p>
 <div class="nums"><div><b>2 programas</b><span>con convocatoria 2027-I</span></div><div><b>Virtual</b><span>modalidad</span></div><div><b>Lima, Rímac</b><span>sede de la Unidad de Posgrado</span></div></div>
-</div></section>
-<img class="band" src="img/fieecs_letras.jpg" alt="Letras de la FIEECS en el patio de la facultad" style="object-position:50% 100%">
+</div><img class="himg" src="img/fieecs_letras.jpg" alt="Edificio de la FIEECS con las letras de la facultad en el patio"></div></section>
 
 <section id="programas"><div class="wrap">
 <h2>Programas abiertos</h2><p style="color:#55645D;max-width:36em">Cada programa tiene su propia página con plan de estudios, docentes, inversión y admisión.</p>
