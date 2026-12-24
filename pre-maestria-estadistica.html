@@ -106,12 +106,12 @@ h3{font-size:22px;font-weight:700;color:var(--wine)}
 .chead small{font:700 14px Archivo,'DM Sans';color:#F6C9A9}
 .chead h2{color:#fff;margin:6px 0 0}
 .band{width:100%;height:clamp(200px,26vw,340px);object-fit:cover;display:block}
-.curso .top{display:grid;grid-template-columns:1fr 260px;gap:48px;align-items:start}
+.curso .top{display:grid;grid-template-columns:1fr 200px;gap:56px;align-items:start}
 .curso small.c{font:700 14px Archivo,'DM Sans';color:var(--gold)}
 .curso h2{margin-top:6px}
 .curso .tag{font:600 18px Archivo,'DM Sans';color:var(--red);margin-bottom:14px}
 .curso .who{text-align:center}
-.curso .who img{width:100%;border-radius:18px;aspect-ratio:388/460;object-fit:cover}
+.curso .who img{width:100%;border-radius:16px;aspect-ratio:1/1;object-fit:cover;box-shadow:0 10px 24px rgba(126,29,44,.12)}
 .curso .who b{display:block;font:700 20px Archivo,'DM Sans';color:var(--wine);margin-top:12px}
 .curso .who span{display:block;font-size:14.5px;color:var(--mute)}
 .meta{display:flex;flex-wrap:wrap;gap:8px 30px;margin:18px 0 0;font-weight:600;color:var(--wine)}
@@ -128,9 +128,9 @@ h3{font-size:22px;font-weight:700;color:var(--wine)}
 .imp b{display:block;font:700 15px Archivo,'DM Sans';color:var(--wine);margin-bottom:4px}
 .imp p{font-size:14.5px;color:var(--mute)}
 /* docentes */
-.doc{display:grid;grid-template-columns:240px 1fr;gap:44px;padding:40px 0;border-top:1px solid var(--line)}
+.doc{display:grid;grid-template-columns:180px 1fr;gap:44px;padding:40px 0;border-top:1px solid var(--line);align-items:start}
 .doc:first-of-type{margin-top:30px}
-.doc img{border-radius:16px;width:100%}
+.doc img{border-radius:16px;width:100%;aspect-ratio:1/1;object-fit:cover;box-shadow:0 10px 24px rgba(126,29,44,.12)}
 .doc h3{font-size:30px;font-weight:800}
 .doc .lin{color:var(--red);font-weight:600;margin:6px 0 18px}
 .doc dl{display:grid;grid-template-columns:200px 1fr;gap:12px 24px;font-size:15.5px}
@@ -180,8 +180,8 @@ footer img{height:38px}footer a{color:#fff}
  .hero .g,.ruta,.two,.fin .g,.curso .top,.doc,.price{grid-template-columns:1fr}
  .obj,.imp,.fort{grid-template-columns:1fr 1fr;gap:24px}
  .units,.units.six,.notes{grid-template-columns:1fr}
- .curso .who{max-width:220px}
- .doc img{max-width:220px}
+ .curso .who{max-width:180px}
+ .doc img{max-width:160px}
  .doc dl{grid-template-columns:1fr;gap:2px}.doc dd{margin-bottom:12px}
  .price>div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
 }
@@ -267,7 +267,7 @@ footer img{height:38px}footer a{color:#fff}
    <p class="narrow" style="color:#4a3a3e">Este curso establece un núcleo básico y fundamental de conocimientos en Teoría de Probabilidad y Estadística Matemática. Es el puente hacia modelamientos más avanzados en inferencia, machine learning, modelos bayesianos, procesos estocásticos y modelamiento cuantitativo.</p>
    <div class="meta"><div><span>Docente</span>Melba Torres</div><div><span>Horario</span>Jueves 19:00–22:00 y sábados 09:00–12:00</div><div><span>Duración</span>42 horas · 14 sesiones</div></div>
   </div>
-  <div class="who"><img src="img/pre_melba.jpg" alt="Fotografía de Melba Torres"><b>Melba Torres</b><span>Jueves 19:00–22:00 · Sábados 09:00–12:00</span></div>
+  <div class="who"><img src="img/mcies_melba.jpg" alt="Fotografía de Melba Torres"><b>Melba Torres</b><span>Jueves 19:00–22:00 · Sábados 09:00–12:00</span></div>
  </div>
  <div class="units six">
   <div><h4>Fundamentos de probabilidad</h4><ul><li>Espacio muestral y eventos</li><li>Axiomas y propiedades básicas</li><li>Operaciones entre eventos</li><li>Interpretación probabilística</li></ul></div>
@@ -292,7 +292,7 @@ footer img{height:38px}footer a{color:#fff}
   <div><h3>Helder Rojas</h3><p class="lin">IA generativa · Análisis estocástico · Aprendizaje de máquina · Deep learning</p>
   <dl><dt>Formación y trayectoria</dt><dd><ul><li>PhD en Física Matemática por la UNED, España.</li><li>MSc en Estadística por el IME-USP, Brasil.</li><li>Investigador posdoctoral en el Centro para Ciencias de la Complejidad del Imperial College London, Reino Unido.</li></ul></dd>
   <dt>Experiencia actual</dt><dd><ul><li>Docente del DCIES y coordinador de la Maestría en Data Science de la FIEECS-UNI.</li><li>Experiencia en ciencia de datos e inteligencia artificial en el sector financiero de Brasil, Colombia y Perú.</li><li>Gerente de IA y Riesgos de Tecnologías Emergentes, BCP (Perú).</li></ul></dd></dl></div></article>
- <article class="doc"><img src="img/pre_melba.jpg" alt="Fotografía de Melba Torres" loading="lazy">
+ <article class="doc"><img src="img/mcies_melba.jpg" alt="Fotografía de Melba Torres" loading="lazy">
   <div><h3>Melba Torres</h3><p class="lin">Reinforcement learning · Generative AI · Sistemas inteligentes</p>
   <dl><dt>Formación y trayectoria</dt><dd><ul><li>Doctoranda en Sistemas Inteligentes en el Departamento de Inteligencia Artificial de la UNED, España.</li><li>Su investigación se orienta al aprendizaje por refuerzo impulsado por modelos de lenguaje.</li><li>MSc en Estadística por el IME-USP, Brasil.</li></ul></dd>
   <dt>Experiencia actual</dt><dd><ul><li>Senior Data Scientist en Itaú Unibanco, São Paulo, Brasil.</li><li>Especialista en IA, ciencia de datos financiera y sistemas inteligentes, con experiencia en KPMG, Banco Santander y Mercado Libre.</li><li>Docente y coordinadora académica de la Maestría en Ciencias e Ingeniería Estadística, FIEECS-UNI.</li></ul></dd></dl></div></article>
