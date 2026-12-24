@@ -98,7 +98,14 @@ h3{font-size:22px;font-weight:700;color:var(--wine)}
 .key{margin-top:34px;padding:20px 24px;border-left:4px solid var(--red);background:#fff;max-width:820px}
 .key b{color:var(--wine)}
 /* cursos */
-.curso{padding:88px 0;border-top:1px solid var(--line)}
+.curso{padding:0 0 88px}
+.chead{position:relative;height:clamp(220px,28vw,340px);display:flex;align-items:flex-end;color:#fff;margin-bottom:48px}
+.chead img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.chead:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(62,12,22,.88),rgba(62,12,22,.05) 70%)}
+.chead .wrap{position:relative;z-index:2;width:100%;padding-bottom:30px}
+.chead small{font:700 14px Archivo,'DM Sans';color:#F6C9A9}
+.chead h2{color:#fff;margin:6px 0 0}
+.band{width:100%;height:clamp(200px,26vw,340px);object-fit:cover;display:block}
 .curso .top{display:grid;grid-template-columns:1fr 260px;gap:48px;align-items:start}
 .curso small.c{font:700 14px Archivo,'DM Sans';color:var(--gold)}
 .curso h2{margin-top:6px}
@@ -216,6 +223,7 @@ footer img{height:38px}footer a{color:#fff}
  </div>
 </div></section>
 
+<img class="band" src="img/mcies_ondas.jpg" alt="Malla de datos en forma de ondas, en tonos guinda" loading="lazy">
 <section id="ruta" class="soft"><div class="wrap">
  <h2>Ruta formativa</h2><span class="rule"></span>
  <p class="lead narrow">La pre-maestría consta de 2 cursos principales con el mismo peso académico: 42 horas distribuidas en 14 sesiones cada uno.</p>
@@ -231,9 +239,11 @@ footer img{height:38px}footer a{color:#fff}
  <p class="key"><b>Ingreso directo a la MCIES:</b> sujeto a la aprobación de los 2 cursos y a un promedio ponderado mayor o igual a 12, alcanzando vacante en estricto orden de mérito.</p>
 </div></section>
 
-<section id="curso1" class="curso"><div class="wrap">
+<section id="curso1" class="curso">
+<div class="chead"><img src="img/mcies_red.jpg" alt="Red de nodos y gráficos de datos en tonos guinda" loading="lazy"><div class="wrap"><small>Curso 01</small><h2>Cálculo Vectorial y Tensorial para Inteligencia Artificial</h2></div></div>
+<div class="wrap">
  <div class="top">
-  <div><small class="c">Curso 01</small><h2>Cálculo Vectorial y Tensorial para Inteligencia Artificial</h2>
+  <div>
    <p class="tag">Base matemática para optimización, redes neuronales y aprendizaje profundo.</p>
    <p class="narrow" style="color:#4a3a3e">El curso fortalece los fundamentos del cálculo multivariable, matricial y tensorial, conectándolos con problemas y modelos de inteligencia artificial. Se estudian gradientes, jacobianas, hessianas, tensores y regla de la cadena, enfatizando su interpretación geométrica y su aplicación al cálculo de gradientes en modelos modernos de IA.</p>
    <div class="meta"><div><span>Docente</span>Helder Rojas</div><div><span>Horario</span>Martes y miércoles, 19:00–22:00</div><div><span>Duración</span>42 horas · 14 sesiones</div></div>
@@ -248,9 +258,11 @@ footer img{height:38px}footer a{color:#fff}
  <div class="dev"><h4>¿Qué desarrollarás?</h4><div class="chips"><span>Pensamiento geométrico y analítico</span><span>Modelación en espacios de alta dimensión</span><span>Bases para optimización y aprendizaje automático</span><span>Fundamentos para deep learning y modelos generativos</span></div></div>
 </div></section>
 
-<section id="curso2" class="curso soft"><div class="wrap">
+<section id="curso2" class="curso soft">
+<div class="chead"><img src="img/mcies_curvas.jpg" alt="Curvas y distribuciones de datos en tonos guinda" loading="lazy"><div class="wrap"><small>Curso 02</small><h2>Introducción a Modelos Probabilísticos</h2></div></div>
+<div class="wrap">
  <div class="top">
-  <div><small class="c">Curso 02</small><h2>Introducción a Modelos Probabilísticos</h2>
+  <div>
    <p class="tag">Puente hacia modelos avanzados.</p>
    <p class="narrow" style="color:#4a3a3e">Este curso establece un núcleo básico y fundamental de conocimientos en Teoría de Probabilidad y Estadística Matemática. Es el puente hacia modelamientos más avanzados en inferencia, machine learning, modelos bayesianos, procesos estocásticos y modelamiento cuantitativo.</p>
    <div class="meta"><div><span>Docente</span>Melba Torres</div><div><span>Horario</span>Jueves 19:00–22:00 y sábados 09:00–12:00</div><div><span>Duración</span>42 horas · 14 sesiones</div></div>
