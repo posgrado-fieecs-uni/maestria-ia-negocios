@@ -64,22 +64,41 @@ section{padding:88px 0}
 .prog dt{font-size:13.5px;color:#55645D}.prog dd{margin:0;font:700 17px Archivo,'DM Sans';color:#15211C}
 .prog .ac{display:flex;gap:12px;flex-wrap:wrap}
 .prog .btn.pv{background:#00533E;border-color:#00533E;color:#fff}.prog .btn.pv:hover{background:#003A2B}
-.ruta{background:#F3F7F5}
-.cx{display:grid;grid-template-columns:1fr 200px 1.1fr;grid-template-rows:auto auto;align-items:center;margin-top:44px;column-gap:0}
-.cx-a{grid-row:1/3;display:block;padding:28px;background:#fff;border:1px solid #D6E3DC;border-radius:12px;text-decoration:none;color:inherit;transition:.2s}
-.cx-a:hover,.cx-d:hover{border-color:#00533E;box-shadow:0 10px 26px rgba(0,58,43,.08)}
-.cx-a h3{font-size:24px;color:#003A2B;margin:4px 0 8px}.cx-a p{color:#55645D}
+
+.mp-in{color:#55645D;max-width:44em;margin-top:12px}
+.ruta{background:#F3F7F5;background-image:radial-gradient(#D6E3DC 1px,transparent 1px);background-size:22px 22px}
+.mp{position:relative;display:grid;grid-template-columns:minmax(240px,1fr) 96px minmax(270px,1.1fr) 96px minmax(220px,.9fr);grid-template-rows:auto repeat(3,auto);row-gap:18px;margin-top:44px}
+.mp-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:0}
+.mp-h{grid-row:1;display:flex;align-items:center;gap:12px;padding-bottom:10px;border-bottom:2px solid #D6E3DC;margin-bottom:8px}
+.mp-h>span{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#003A2B;color:#fff;font:700 15px Archivo,'DM Sans'}
+.mp-h b{display:block;font:700 18px Archivo,'DM Sans';color:#003A2B;line-height:1.2}.mp-h small{font-size:13px;color:#55645D}
+.mp-n{position:relative;z-index:1;display:block;align-self:center;padding:22px 22px 20px 22px;background:#fff;border-radius:16px;text-decoration:none;color:#15211C;box-shadow:0 1px 2px rgba(0,0,0,.05),0 8px 24px -12px var(--c);border:1px solid #E3EDE8;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.mp-n:before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:linear-gradient(90deg,var(--c2),var(--c))}
+a.mp-n:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgba(0,0,0,.05),0 16px 34px -14px var(--c)}
+.mp-i{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--c),var(--c2));margin-bottom:12px}
+.mp-n small{display:block;font-size:12.5px;font-weight:700;color:var(--c)}
+.mp-n h3{font-size:19px;color:#15211C;margin-top:3px;line-height:1.25}
+.mp-n p{font-size:14.5px;color:#55645D;margin-top:6px;line-height:1.5}
+.mp-n .mp-to{padding:8px 12px;border-radius:8px;background:color-mix(in srgb,var(--c) 9%,#fff);color:#2C3A34;font-size:14px}
+.mp-n .mp-to b{color:var(--c2)}
+.mp-dp{display:inline-block;padding:5px 10px;border-radius:999px;background:#FBF3E2;color:#8A5D12!important;font-size:12.5px!important;font-weight:600}
+.mp-n .go{color:var(--c2);border-color:var(--c);margin-top:12px;font-size:15px}
+.mp-n.off{background:#FFFDF8;border-style:dashed;border-color:#E4CFA4}
+.mp-svg path{fill:none;stroke-width:2.5;stroke-linecap:round}
+.mp-svg path.fl{stroke-dasharray:1 11;stroke-width:2.5;animation:mpf 1.4s linear infinite;opacity:.95}
+@keyframes mpf{to{stroke-dashoffset:-24}}
+@media(prefers-reduced-motion:reduce){.mp-svg path.fl{animation:none}}
+.mp-k{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px 32px;margin-top:40px;padding-top:24px;border-top:1px solid #D6E3DC}
+.mp-k>div{display:flex;gap:12px;align-items:flex-start}.mp-k span{font-size:14.5px;color:#2C3A34;line-height:1.55}.mp-k b{color:#003A2B}
+.mp-k i{flex:none;width:34px;height:0;margin-top:11px;border-top:3px solid}
+.mp-k i.l1{border:0;height:4px;margin-top:10px;border-radius:2px;background:linear-gradient(90deg,#4B3F8F,#00704F)}
+.mp-k i.l2{border-top:3px dotted #B07A1E}
+.mp-k i.l3{border:0;height:auto;margin-top:0;display:flex;justify-content:center}
+@media(max-width:980px){.mp{grid-template-columns:1fr;row-gap:14px}.mp-svg{display:none}.mp>*{grid-column:1!important;grid-row:auto!important}
+.mp-h{margin-top:18px}#n-pds{order:2}#n-pmc{order:3}.mp-h:nth-of-type(2){order:4}#n-mds{order:5}#n-mian{order:6}#n-mcies{order:7}.mp-h:nth-of-type(3){order:8}#n-dc{order:9}.mp-h:first-of-type{order:1}}
+
 .go{display:inline-block;margin-top:14px;font-weight:600;color:#00533E;border-bottom:2px solid #C29940}
-.cx-m{grid-row:1/3;grid-column:2;align-self:stretch;display:flex}.cx-m svg{width:100%;height:100%;min-height:220px}
-.cx-c{grid-column:1/-1;grid-row:3;margin-top:22px;padding-left:16px;border-left:3px solid #C29940;max-width:640px}
-.cx-c b{display:block;font-family:Archivo,'DM Sans';color:#003A2B}.cx-c span{color:#2C3A34;font-size:15.5px}
-.cx-b{grid-column:3;grid-row:1/3;display:grid;gap:18px}
-.cx-d{display:block;padding:20px 24px;background:#fff;border:1px solid #D6E3DC;border-radius:12px;text-decoration:none;color:inherit;transition:.2s}
-.cx-d h3{font-size:20px;color:#003A2B;margin-bottom:4px}.cx-d p{font-size:15px;color:#55645D}.cx-d .go{margin-top:10px}
-.cx-d.off{background:transparent;border-style:dashed}.cx-d.off:hover{box-shadow:none;border-color:#D6E3DC}
 .soon2{display:inline-block;margin-top:10px;font-size:13.5px;color:#7a6a3a}
-.cx-alt{margin-top:30px;color:#55645D;font-size:15.5px}
-@media(max-width:860px){.cx{grid-template-columns:1fr}.cx-a,.cx-b,.cx-c,.cx-m{grid-column:1;grid-row:auto}.cx-m{display:none}.cx-c{margin:20px 0}}
 .flow{display:grid;grid-template-columns:1fr auto 1fr;gap:28px;align-items:center;margin-top:40px}
 .flow .n{padding:6px 0}
 .flow h3{font-size:21px;color:#003A2B;margin-bottom:6px}.flow p{font-size:15.5px;color:#55645D}
@@ -136,25 +155,47 @@ footer img{height:46px;margin-bottom:14px}
 </div></section>
 
 <section class="ruta" id="ruta"><div class="wrap">
-<h2>Cómo se conectan</h2><p style="color:#55645D;max-width:40em">Cada pre-maestría es una vía de ingreso directo. La de Data Science e IA conduce a dos maestrías y decides al terminar los cursos; la de Ciencias e Ingeniería Estadística conduce a la MCIES.</p>
-<div class="cx">
- <a class="cx-a" href="pre-maestria.html"><span class="tag">Inicio: 18 de enero de 2027</span><h3>Pre-Maestría en Data Science e IA</h3><p>2 cursos · 84 horas · 7 semanas</p><span class="go">Ver la pre-maestría</span></a>
- <div class="cx-m" aria-hidden="true"><svg viewBox="0 0 200 220" preserveAspectRatio="none"><path d="M0 110H70C110 110 110 40 200 40M70 110C110 110 110 180 200 180" fill="none" stroke="#C29940" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg></div>
- <div class="cx-c"><b>Ingreso directo</b><span>Apruebas ambos cursos con promedio ponderado de 12 o más y alcanzas vacante en orden de mérito.</span></div>
- <div class="cx-b">
-  <a class="cx-d" href="data-science.html"><h3>Maestría en Data Science</h3><p>Construye, implementa y despliega soluciones de datos e IA. Inicio: 1 de abril de 2027.</p><span class="go">Ver la maestría</span></a>
-  <a class="cx-d" href="ia-negocios.html"><h3>Maestría en IA para los Negocios</h3><p>Integra IA en procesos y servicios y evalúa su impacto.</p><span class="go">Ver la maestría</span></a>
- </div>
+<h2>Cómo se conectan los programas</h2>
+<p class="mp-in">Una ruta en tres etapas. Las pre-maestrías te preparan y te dan ingreso directo; las maestrías te forman en cuatro ciclos; el doctorado continúa la ruta de investigación.</p>
+<div class="mp" id="mapa">
+<svg class="mp-svg" id="mpsvg" aria-hidden="true"></svg>
+<div class="mp-h" style="grid-column:1"><span>1</span><div><b>Preparación</b><small>Desde el 18 de enero de 2027 · 7 semanas</small></div></div>
+<div class="mp-h" style="grid-column:3"><span>2</span><div><b>Maestría</b><small>Desde abril de 2027 · 4 ciclos · 48 créditos</small></div></div>
+<div class="mp-h" style="grid-column:5"><span>3</span><div><b>Doctorado</b><small>Investigación avanzada</small></div></div>
+
+<a class="mp-n" id="n-pds" href="pre-maestria.html" style="--c:#4B3F8F;--c2:#25476D;grid-column:1;grid-row:2/4">
+<span class="mp-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5M22 9v5"/></svg></span><small>Pre-Maestría</small><h3>Data Science e Inteligencia Artificial</h3>
+<p>2 cursos · 84 horas · 7 semanas</p>
+<p class="mp-to">Al terminar eliges: <b>Data Science</b> o <b>IA para los Negocios</b></p><span class="go">Ver la pre-maestría</span></a>
+
+<a class="mp-n" id="n-pmc" href="pre-maestria-estadistica.html" style="--c:#9E2436;--c2:#7E1D2C;grid-column:1;grid-row:4">
+<span class="mp-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16M7 16c2-8 4-8 6-3s4 5 6-3"/></svg></span><small>Pre-Maestría</small><h3>Ciencias e Ingeniería Estadística</h3>
+<p>2 cursos de 42 horas</p>
+<p class="mp-to">Conduce a la <b>MCIES</b></p><span class="go">Ver la pre-maestría</span></a>
+
+<a class="mp-n" id="n-mds" href="data-science.html" style="--c:#00704F;--c2:#00533E;grid-column:3;grid-row:2">
+<span class="mp-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 6a2 2 0 1 0 0 .1M5 18a2 2 0 1 0 0 .1M12 12a2 2 0 1 0 0 .1M19 6a2 2 0 1 0 0 .1M19 18a2 2 0 1 0 0 .1M7 7l3.5 3.5M7 17l3.5-3.5M13.5 10.5L17 7M13.5 13.5L17 17"/></svg></span><small>MDS · Inicio 1 de abril</small><h3>Maestría en Data Science</h3>
+<p>Soluciones de datos e IA en producción.</p><span class="go">Ver la maestría</span></a>
+
+<a class="mp-n" id="n-mian" href="ia-negocios.html" style="--c:#0B8A8F;--c2:#0A5F66;grid-column:3;grid-row:3">
+<span class="mp-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 10h.01M15 10h.01M9 13h.01M15 13h.01"/></svg></span><small>MIAN · Inicio 5 de abril</small><h3>Maestría en IA para los Negocios</h3>
+<p>IA integrada a procesos y servicios, con impacto medible.</p><span class="go">Ver la maestría</span></a>
+
+<a class="mp-n" id="n-mcies" href="maestria-estadistica.html" style="--c:#31508A;--c2:#263B60;grid-column:3;grid-row:4">
+<span class="mp-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5H6l6 7-6 7h12"/></svg></span><small>MCIES · Inicio 1 de abril</small><h3>Maestría en Ciencias e Ingeniería Estadística</h3>
+<p>Modelos estadísticos con rigor científico.</p>
+<p class="mp-dp">Diploma en Ingeniería Estadística al aprobar los ciclos I y II</p><span class="go">Ver la maestría</span></a>
+
+<div class="mp-n off" id="n-dc" style="--c:#B07A1E;--c2:#8A5D12;grid-column:5;grid-row:2/5">
+<span class="mp-i"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/></svg></span><small>DCIES · Pronto en este sitio</small><h3>Doctorado en Ciencias e Ingeniería Estadística</h3>
+<p>Nuevo conocimiento en estadística, machine learning, IA o computación: tesis doctoral y publicaciones.</p></div>
 </div>
-<div class="cx" style="margin-top:40px">
- <a class="cx-a" href="pre-maestria-estadistica.html"><span class="tag">Inicio: 18 de enero de 2027</span><h3>Pre-Maestría en Ciencias e Ingeniería Estadística</h3><p>2 cursos de 42 horas</p><span class="go">Ver la pre-maestría</span></a>
- <div class="cx-m" aria-hidden="true"><svg viewBox="0 0 200 220" preserveAspectRatio="none"><path d="M0 110H200" fill="none" stroke="#C29940" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg></div>
- <div class="cx-c"><b>Ingreso directo</b><span>Apruebas ambos cursos con promedio ponderado de 12 o más y alcanzas vacante en orden de mérito.</span></div>
- <div class="cx-b">
-  <a class="cx-d" href="maestria-estadistica.html"><h3>Maestría en Ciencias e Ingeniería Estadística</h3><p>Formula, analiza y evalúa modelos estadísticos con rigor científico. Inicio: 1 de abril de 2027.</p><span class="go">Ver la maestría</span></a>
- </div>
+
+<div class="mp-k">
+<div><i class="l1"></i><span><b>Ingreso directo desde la pre-maestría.</b> Apruebas ambos cursos con promedio ponderado de 12 o más y alcanzas vacante en orden de mérito. Quedas exonerado del prospecto y del derecho de admisión.</span></div>
+<div><i class="l2"></i><span><b>Continuidad hacia el doctorado.</b> La MCIES, y también la MDS, forman la base para la investigación doctoral en el DCIES.</span></div>
+<div><i class="l3"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#55645D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3h5v18h-5M10 8l4 4-4 4M14 12H3"/></svg></i><span><b>Ingreso ordinario.</b> También puedes postular directamente a cualquier maestría, sin pre-maestría, con ensayo y entrevista.</span></div>
 </div>
-<p class="cx-alt">¿Prefieres no llevar la pre-maestría? También puedes postular por <b>Ingreso Ordinario</b> de cada maestría.</p>
 </div></section>
 
 <footer><div class="wrap g">
@@ -162,5 +203,25 @@ footer img{height:46px;margin-bottom:14px}
 <div><b>Contacto</b><p style="line-height:1.9;margin-top:6px">Av. Túpac Amaru 210, Rímac, Lima<br><a href="mailto:info.posgrado.fieecs@uni.edu.pe">info.posgrado.fieecs@uni.edu.pe</a><br>IA para los Negocios y Estadística · <a href="https://wa.me/51941694239" target="_blank" rel="noopener">Luz Medina, +51 941 694 239</a><br>Data Science · <a href="https://wa.me/51968744060" target="_blank" rel="noopener">Stephany, +51 968 744 060</a><br><a href="https://chat.whatsapp.com/CFsHvmRGFLG3pl2PTQd4PS" target="_blank" rel="noopener">Grupo de WhatsApp del posgrado</a></p></div>
 <div><b>Programas</b><p style="line-height:1.9;margin-top:6px"><a href="data-science.html">Maestría en Data Science</a><br><a href="ia-negocios.html">Maestría en IA para los Negocios</a><br><a href="maestria-estadistica.html">Maestría en Ciencias e Ing. Estadística</a><br><a href="pre-maestria.html">Pre-Maestría en Data Science e IA</a><br><a href="pre-maestria-estadistica.html">Pre-Maestría en Ciencias e Ing. Estadística</a></p></div>
 </div></footer>
+<script>(function(){
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches,M=document.getElementById('mapa'),S=document.getElementById('mpsvg');if(!M)return;
+var E=[['n-pds','n-mds','#4B3F8F','#00704F',1],['n-pds','n-mian','#4B3F8F','#0B8A8F',1],['n-pmc','n-mcies','#9E2436','#31508A',1],['n-mds','n-dc','#00704F','#B07A1E',2],['n-mcies','n-dc','#31508A','#B07A1E',2]];
+function draw(){
+ if(getComputedStyle(S).display=='none'){S.innerHTML='';return}
+ var R=M.getBoundingClientRect(),h='<defs>',p='';
+ E.forEach(function(e,k){
+  var a=document.getElementById(e[0]).getBoundingClientRect(),b=document.getElementById(e[1]).getBoundingClientRect();
+  var sx=a.right-R.left,sy=a.top+a.height/2-R.top,ex=b.left-R.left,ey=b.top+b.height/2-R.top;
+  if(e[1]=='n-dc'){ey=b.top+b.height/2-R.top+(e[0]=='n-mds'?-30:30)}
+  var dx=(ex-sx)/2,d='M'+sx+' '+sy+' C'+(sx+dx)+' '+sy+' '+(ex-dx)+' '+ey+' '+ex+' '+ey;
+  h+='<linearGradient id="g'+k+'" gradientUnits="userSpaceOnUse" x1="'+sx+'" y1="0" x2="'+ex+'" y2="0"><stop offset="0" stop-color="'+e[2]+'"/><stop offset="1" stop-color="'+e[3]+'"/></linearGradient>';
+  if(e[4]==1){p+='<path d="'+d+'" stroke="url(#g'+k+')" stroke-width="4"/>'+(RM?'':'<circle r="4.5" fill="#fff" stroke="'+e[3]+'" stroke-width="2.5"><animateMotion dur="2.8s" begin="'+(k*.6)+'s" repeatCount="indefinite" path="'+d+'"/></circle>')}
+  else{p+='<path d="'+d+'" stroke="url(#g'+k+')" stroke-dasharray="2 7" stroke-width="3" opacity=".9"/>'}
+  p+='<circle cx="'+sx+'" cy="'+sy+'" r="5" fill="'+e[2]+'"/><circle cx="'+ex+'" cy="'+ey+'" r="5" fill="#fff" stroke="'+e[3]+'" stroke-width="2.5"/>';
+ });
+ S.innerHTML=h+'</defs>'+p;
+}
+draw();addEventListener('resize',draw);addEventListener('load',draw);if(document.fonts)document.fonts.ready.then(draw);
+})();</script>
 <script>(function(){var p=document.getElementById('pm'),b=document.getElementById('pmb');b.onclick=function(e){e.stopPropagation();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o)};document.addEventListener('click',function(e){if(!p.contains(e.target))p.classList.remove('open')})})();</script>
 </body></html>
