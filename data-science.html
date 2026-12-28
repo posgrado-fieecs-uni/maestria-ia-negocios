@@ -170,13 +170,6 @@ h2{font-size:clamp(30px,3.6vw,46px);font-weight:800}
 .dsc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:14px}
 .dsc div{display:flex;align-items:center;gap:18px}
 .dsc b{font:800 40px Archivo,'DM Sans';color:#D9B65C;white-space:nowrap}.dsc span{font-size:16px;color:#E6F0EA;line-height:1.4}
-.calc{margin-top:44px;padding-top:32px;border-top:1px solid rgba(255,255,255,.16)}
-.calc .opts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:14px}
-.calc label{display:flex;align-items:center;gap:10px;font-size:16px;color:#E6F0EA;cursor:pointer;min-height:40px}
-.calc input{width:18px;height:18px;accent-color:#D9B65C}
-.calc .res{display:flex;flex-wrap:wrap;gap:18px 48px;margin-top:22px}
-.calc .res b{display:block;font:800 30px Archivo,'DM Sans';color:#fff}
-.calc .res span{font-size:14px;color:#A9C7B8}
 /* admisión */
 .seg{display:flex;gap:6px;padding:5px;background:#F4F7F5;border-radius:10px}
 .seg button{min-height:40px;padding:0 16px;border-radius:7px;border:0;background:transparent;color:#55645D;font-size:15px}
@@ -405,17 +398,6 @@ footer .bt{max-width:1200px;margin:0 auto;padding:20px 32px 36px;border-top:1px 
 <div><b>16 %</b><span>Pagando la maestría completa por adelantado</span></div>
 <div><b>15 %</b><span>Egresados de la UNI</span></div>
 </div>
-<div class="calc">
-<p style="font-weight:700;color:#fff">Calcula tu enseñanza</p>
-<div class="opts" role="radiogroup" aria-label="Forma de pago">
-<label><input type="radio" name="fp" value="0" checked>Mensual (24 cuotas)</label>
-<label><input type="radio" name="fp" value="8">Ciclo adelantado (−8 %)</label>
-<label><input type="radio" name="fp" value="16">Maestría completa adelantada (−16 %)</label>
-</div>
-<div class="opts"><label><input type="checkbox" id="uni">Soy egresado de la UNI (−15 %)</label></div>
-<div class="res" id="res"></div>
-<p style="font-size:13.5px;color:#A9C7B8;margin-top:14px" id="resn"></p>
-</div>
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:36px">
 <a class="btn" data-wa-pago href="#" style="background:#fff;border-color:#fff;color:#003A2B;font-weight:700"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg>Solicitar orden de pago por WhatsApp</a>
 <a class="btn w" href="mailto:info.posgrado.fieecs@uni.edu.pe?subject=Orden%20de%20pago%20-%20Maestr%C3%ADa%20en%20Data%20Science">Escribir al correo</a>
@@ -617,15 +599,6 @@ function rDoc(){
 }
 $('#dgr').addEventListener('click',e=>{const b=e.target.closest('button');if(b){doc=+b.dataset.i;rDoc()}});
 $('#dart').addEventListener('click',e=>{const b=e.target.closest('button[data-d]');if(b){doc=(doc+ +b.dataset.d+DD.length)%DD.length;rDoc()}});rDoc();
-const S=n=>'S/ '+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-function rCalc(){
- const fp=+document.querySelector('input[name=fp]:checked').value, uni=$('#uni').checked, base=28800;
- const t=Math.max(fp,uni?15:0), tot=base*(1-t/100);
- const per = fp==0 ? ['Cada mensualidad',S(tot/24)] : fp==8 ? ['Cada ciclo',S(tot/4)] : ['Pago único',S(tot)];
- $('#res').innerHTML=`<div><b>${S(tot)}</b><span>Enseñanza total${t?` (−${t} %)`:''}</span></div><div><b>${per[1]}</b><span>${per[0]}</span></div><div><b>${S(656*4)}</b><span>Matrículas (4 × S/ 656)</span></div>`;
- $('#resn').textContent=(uni&&fp?'El cálculo aplica solo el mayor descuento; confirma con Administración si son acumulables. ':'')+'Referencial. Confirma tu monto con Administración al solicitar la orden de pago.';
-}
-document.querySelectorAll('input[name=fp],#uni').forEach(i=>i.addEventListener('change',rCalc));rCalc();
 document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x==b));$('#m-ord').hidden=b.dataset.m!='ord';$('#m-pre').hidden=b.dataset.m!='pre'}));
 $('#faqs').innerHTML=DATA.faq.map(([q,a],i)=>`<details${i?'':' open'}><summary>${q}</summary><p>${a}</p></details>`).join('');
 (function(){var p=$('#pm'),b=$('#pmb');b.onclick=function(e){e.stopPropagation();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o)};document.addEventListener('click',function(e){if(!p.contains(e.target))p.classList.remove('open')})})();
